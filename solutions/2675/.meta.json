@@ -1,0 +1,18 @@
+{
+  "C++17": {
+    "code_length": 427,
+    "file": "main.cpp",
+    "memory_kb": 1112,
+    "submission_id": 95361655,
+    "time_ms": 0,
+    "timestamp": 1749958181
+  },
+  "C99": {
+    "code_length": 486,
+    "file": "main.c",
+    "memory_kb": 1116,
+    "submission_id": 95361502,
+    "time_ms": 0,
+    "timestamp": 1749957763
+  }
+}
