@@ -1,0 +1,65 @@
+# 31403. $A + B - C$
+
+- 시간 제한: 1 초
+- 메모리 제한: 1024 MB
+- [백준에서 보기](https://www.acmicpc.net/problem/31403)
+
+## 문제
+
+<div id="problem_description" class="problem-text">
+				<p>JavaScript에서 $+, -$은 수에 대해서는 일반적인 의미의 덧셈 뺄셈의 의미를 가지고 있습니다. 하지만 문자열에 대해서 $+$는 두 문자열을 이어붙이라는 의미이고, $-$는 양쪽 문자열을 수로 해석한 이후에 빼라는 의미입니다.</p>
+
+<p>$A, B, C$를 각각 수와 문자열로 생각했을 때 $A+B-C$를 출력하세요.</p>
+
+				</div>
+
+## 입력
+
+<div id="problem_input" class="problem-text">
+					<p>첫 줄에는 정수 $A$가 주어집니다. $(1 \le A \le 1\,000)$</p>
+
+<p>둘째 줄에는 정수 $B$가 주어집니다. $(1 \le B \le 1\,000)$</p>
+
+<p>셋째 줄에는 정수 $C$가 주어집니다. $(1 \le C \le 1\,000)$</p>
+
+<p>주어지는 모든 수는 $0$으로 시작하지 않는 양의 정수입니다.</p>
+
+					</div>
+
+## 출력
+
+<div id="problem_output" class="problem-text">
+					<p>첫 줄에는 $A, B, C$를 수로 생각했을 때, $A+B-C$를 출력하세요.</p>
+
+<p>둘째 줄에는 $A, B, C$를 문자열로 생각했을 때, $A+B-C$를 출력하세요.</p>
+
+					</div>
+
+## 제한
+
+<div id="problem_limit" class="problem-text">
+						</div>
+
+## 예제
+
+### 예제 입력 1
+
+```
+3
+4
+5
+```
+
+### 예제 출력 1
+
+```
+2
+29
+```
+
+## 힌트
+
+<div id="problem_hint" class="problem-text">
+				<p>$A+B-C$는 수와 문자열 모두에서 $+$를 먼저 계산 한 이후 $-$를 계산합니다.</p>
+
+				</div>
