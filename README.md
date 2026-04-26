@@ -78,4 +78,4 @@
 - `problems/class-{1..10}/` — solved.ac Class 문제 메타데이터 (총 460)
 - `activity/` — 통계 (`stats.json`), 잔디 (`grass.json`), 제출 로그 (`submissions.jsonl`), 월별 리포트 (`monthly/`), 일자별 스냅샷 (`snapshots/`)
 
-자동 갱신: [boj-archiver](https://github.com/bapuri-commits/boj-archiver) · BOJ 프로필: [soldier0722](https://www.acmicpc.net/user/soldier0722)
+BOJ 프로필: [soldier0722](https://www.acmicpc.net/user/soldier0722)
