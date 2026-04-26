@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>준규는 침대에 누워서 천장을 바라보고 있었다. 천장은 격자판 모양이었고, 계속해서 천장을 바라보다 보니 이런 생각이 들었다.</p>
+<p>준규는 침대에 누워서 천장을 바라보고 있었다. 천장은 격자판 모양이었고, 계속해서 천장을 바라보다 보니 이런 생각이 들었다.</p>
 
 <p>세로 크기가 N이고, 가로 크기가 M인 격자판을 2x1 크기의 도미노를 이용해서 빈 공간이 없도록 채우는 방법의 수는 몇일까?</p>
 
@@ -15,31 +14,21 @@
 
 <p style="text-align: center;"><img alt="" src="/JudgeOnline/upload/201005/dom.PNG" style="height:85px; width:164px" /></p>
 
-<p>N과 M이 주어졌을 때, 격자판을 2x1크기의 도미노로 채우는 방법의 수를 구하는 방법을 작성하시오. 도미노는 회전시켜 1x2크기로 채울 수 있다. 도미노로 모두 채웠을 때, 빈 칸이 존재하면 안 된다.</p>
-
-				</div>
+<p>N과 M이 주어졌을 때, 격자판을 2x1크기의 도미노로 채우는 방법의 수를 구하는 방법을 작성하시오. 도미노는 회전시켜 1x2크기로 채울 수 있다. 도미노로 모두 채웠을 때, 빈 칸이 존재하면 안 된다.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 격자판의 세로 크기 N과 가로 크기 M이 주어진다.</p>
-
-					</div>
+<p>첫째 줄에 격자판의 세로 크기 N과 가로 크기 M이 주어진다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>첫째 줄에 주어진 격자판을 2x1크기의 도미노로 빈 공간이 없도록 채우는 방법의 수를&nbsp;9901로 나눈 나머지를 출력한다.</p>
-
-					</div>
+<p>첫째 줄에 주어진 격자판을 2x1크기의 도미노로 빈 공간이 없도록 채우는 방법의 수를&nbsp;9901로 나눈 나머지를 출력한다.</p>
 
 ## 제한
 
-<div id="problem_limit" class="problem-text">
-			<ul>
-	<li>1 &le; N, M &le; 14</li>
-</ul>
-			</div>
+<ul>
+<li>1 &le; N, M &le; 14</li>
+</ul>
 
 ## 예제
 
@@ -66,9 +55,3 @@
 ```
 0
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

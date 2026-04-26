@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>다각형의 임의의 두 꼭짓점을 연결하는 선분이 항상 다각형 내부에&nbsp;존재하는 다각형을 볼록 다각형이라고 한다. 아래 그림에서 (a)는 볼록 다각형이며, (b)는 볼록 다각형이 아니다.</p>
+<p>다각형의 임의의 두 꼭짓점을 연결하는 선분이 항상 다각형 내부에&nbsp;존재하는 다각형을 볼록 다각형이라고 한다. 아래 그림에서 (a)는 볼록 다각형이며, (b)는 볼록 다각형이 아니다.</p>
 
 <p style="text-align: center;"><img alt="" src="/JudgeOnline/upload/201005/convex(1).png" style="height:129px; width:266px" /></p>
 
@@ -17,30 +16,17 @@
 
 <p style="text-align: center;"><img alt="" src="/JudgeOnline/upload/201005/convv.PNG" style="height:95px; width:121px" /></p>
 
-<p>점의 집합이 주어졌을 때, 볼록 껍질을 이루는 점의 개수를 구하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>점의 집합이 주어졌을 때, 볼록 껍질을 이루는 점의 개수를 구하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 점의 개수 N(3 &le; N &le; 100,000)이 주어진다. 둘째 줄부터 N개의 줄에 걸쳐 각 점의 x좌표와 y좌표가 빈 칸을 사이에 두고 주어진다. 주어지는 모든 점의 좌표는 다르다. x좌표와 y좌표의 범위는 절댓값 40,000을 넘지 않는다. 입력으로 주어지는 다각형의 모든 점이 일직선을 이루는 경우는 없다.</p>
-
-					</div>
+<p>첫째 줄에 점의 개수 N(3 &le; N &le; 100,000)이 주어진다. 둘째 줄부터 N개의 줄에 걸쳐 각 점의 x좌표와 y좌표가 빈 칸을 사이에 두고 주어진다. 주어지는 모든 점의 좌표는 다르다. x좌표와 y좌표의 범위는 절댓값 40,000을 넘지 않는다. 입력으로 주어지는 다각형의 모든 점이 일직선을 이루는 경우는 없다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>첫째 줄에 볼록 껍질을 이루는 점의 개수를 출력한다.</p>
+<p>첫째 줄에 볼록 껍질을 이루는 점의 개수를 출력한다.</p>
 
-<p>볼록 껍질의 변에 점이 여러 개 있는 경우에는 가장 양 끝 점만 개수에 포함한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>볼록 껍질의 변에 점이 여러 개 있는 경우에는 가장 양 끝 점만 개수에 포함한다.</p>
 
 ## 예제
 
@@ -63,9 +49,3 @@
 ```
 5
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>황금의 땅이라는 별명을 가진 나라가 있다. 이 나라에는 개발 되지 않은 많은 금광들이 존재한다. 이 금광들을 지도상에 표시할 때, 평면상의 점들로 표현한다.&nbsp;</p>
+<p>황금의 땅이라는 별명을 가진 나라가 있다. 이 나라에는 개발 되지 않은 많은 금광들이 존재한다. 이 금광들을 지도상에 표시할 때, 평면상의 점들로 표현한다.&nbsp;</p>
 
 <p style="text-align: center;"><img alt="" src="https://upload.acmicpc.net/c94a9ed0-f79e-4fef-8873-47dfce1d88bd/-/preview/" style="width: 250px; height: 165px;" /></p>
 
@@ -23,28 +22,15 @@
 
 <p style="text-align: center;"><img alt="" src="https://upload.acmicpc.net/dbc65c4c-888e-4c98-9716-2267098ce480/-/preview/" style="width: 250px; height: 165px;" /></p>
 
-<p style="text-align: center;">그림-2</p>
-
-				</div>
+<p style="text-align: center;">그림-2</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫 줄에는 금광들의 개수 N (1 &le; N &le; 3,000)이 주어진다. 이어지는 N개의 줄 각각에는 금광의 좌표 (x, y)를 나타내는 음이 아닌 두 정수 x와 y(0 &le; x, y &le; 10<sup>9</sup>), 그리고 금광을 개발하면 얻게 되는 이익 또는 손해를 나타내는 정수 w(-10<sup>9</sup> &le; w &le; 10<sup>9</sup>)가 주어진다. 금광의 좌표는 모두 서로 다르며 w &gt; 0인 금광은 적어도 하나 존재한다.</p>
-
-					</div>
+<p>첫 줄에는 금광들의 개수 N (1 &le; N &le; 3,000)이 주어진다. 이어지는 N개의 줄 각각에는 금광의 좌표 (x, y)를 나타내는 음이 아닌 두 정수 x와 y(0 &le; x, y &le; 10<sup>9</sup>), 그리고 금광을 개발하면 얻게 되는 이익 또는 손해를 나타내는 정수 w(-10<sup>9</sup> &le; w &le; 10<sup>9</sup>)가 주어진다. 금광의 좌표는 모두 서로 다르며 w &gt; 0인 금광은 적어도 하나 존재한다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>출력은 한 줄로 이루어진다. 금광 개발업자가 직사각형 모양의 땅 R을 사서 얻을 수 있는 최대 개발 이익을 출력한다. 계산 과정에서 32비트 정수 변수가 표현할 수 있는 범위를 넘어서 64비트 정수 변수(long long type)를 사용해야 할 수도 있음에 주의하라.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>출력은 한 줄로 이루어진다. 금광 개발업자가 직사각형 모양의 땅 R을 사서 얻을 수 있는 최대 개발 이익을 출력한다. 계산 과정에서 32비트 정수 변수가 표현할 수 있는 범위를 넘어서 64비트 정수 변수(long long type)를 사용해야 할 수도 있음에 주의하라.</p>
 
 ## 예제
 
@@ -88,9 +74,3 @@
 ```
 18
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

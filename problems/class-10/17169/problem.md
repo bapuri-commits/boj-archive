@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>Ho has arrived in a secret place for her secret business trip. She knows her trip will take at most $N$ days or shorter but doesn&#39;t know the exact number of days she&#39;ll be there. So, <strong>the perfectionist</strong>&nbsp;Ho wants to make the daily meal lists for every possible trip length, $1$ day to $N$ days.</p>
+<p>Ho has arrived in a secret place for her secret business trip. She knows her trip will take at most $N$ days or shorter but doesn&#39;t know the exact number of days she&#39;ll be there. So, <strong>the perfectionist</strong>&nbsp;Ho wants to make the daily meal lists for every possible trip length, $1$ day to $N$ days.</p>
 
 <p>There is the only food court that offers exactly $2N$ kinds of menus (by accident) in this secret place. The food court opens only lunch time and dinner time, and oddly, the prices of lunch and dinner for the same menu can be different.</p>
 
@@ -15,34 +14,24 @@
 
 <p>Under these conditions, she can make her meal lists but realizes that writing every $N(N+1)$ menu is hard and tiresome. So, instead of making the meal lists, she calculates the minimized entire price for $i$ lunch menus and $i$ dinner menus where $i=1$ to $N$.</p>
 
-<p>You, the big fan of Ho, has a supreme task. Print the $N$ prices she calculated.</p>
-
-				</div>
+<p>You, the big fan of Ho, has a supreme task. Print the $N$ prices she calculated.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>The first line contains an integer $N$.</p>
+<p>The first line contains an integer $N$.</p>
 
-<p>In the next $2N$ lines, each line contains two integer $l, d$ denoting the prices of the menus when lunch and dinner respectively.</p>
-
-					</div>
+<p>In the next $2N$ lines, each line contains two integer $l, d$ denoting the prices of the menus when lunch and dinner respectively.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>Print $N$ lines. The $i$-th line ($1 \le i \le N$)&nbsp;should contain an integer denoting the minimized entire price for $i$ lunch menus and $i$ dinner menus.</p>
-
-					</div>
+<p>Print $N$ lines. The $i$-th line ($1 \le i \le N$)&nbsp;should contain an integer denoting the minimized entire price for $i$ lunch menus and $i$ dinner menus.</p>
 
 ## 제한
 
-<div id="problem_limit" class="problem-text">
-			<ul>
-	<li>$1 \leq N \leq 250\,000$</li>
-	<li>$1 \leq l, d \leq 10^9$</li>
-</ul>
-			</div>
+<ul>
+<li>$1 \leq N \leq 250\,000$</li>
+<li>$1 \leq l, d \leq 10^9$</li>
+</ul>
 
 ## 예제
 
@@ -99,9 +88,3 @@
 16
 26
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

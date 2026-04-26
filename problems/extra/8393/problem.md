@@ -6,29 +6,15 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>n이 주어졌을 때, 1부터 n까지 합을 구하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>n이 주어졌을 때, 1부터 n까지 합을 구하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 n (1 &le; n &le; 10,000)이 주어진다.</p>
-
-					</div>
+<p>첫째 줄에 n (1 &le; n &le; 10,000)이 주어진다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>1부터 n까지 합을 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>1부터 n까지 합을 출력한다.</p>
 
 ## 예제
 
@@ -43,9 +29,3 @@
 ```
 6
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

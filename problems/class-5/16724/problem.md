@@ -6,39 +6,25 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>피리 부는 사나이 성우는 오늘도 피리를 분다.</p>
+<p>피리 부는 사나이 성우는 오늘도 피리를 분다.</p>
 
 <p>성우가 피리를 불 때면 영과일 회원들은 자기도 모르게 성우가 정해놓은 방향대로 움직이기 시작한다. 성우가 정해놓은 방향은 총 4가지로 U, D, L, R이고 각각 위, 아래, 왼쪽, 오른쪽으로 이동하게 한다.</p>
 
 <p>이를 지켜보던 재훈이는 더 이상 움직이기 힘들어하는&nbsp;영과일 회원들을 지키기 위해 특정 지점에 &lsquo;SAFE ZONE&rsquo; 이라는 최첨단 방음 시설을 만들어 회원들이 성우의 피리 소리를 듣지 못하게 하려고 한다. 하지만 예산이 넉넉하지 않은 재훈이는 성우가 설정해 놓은 방향을 분석해서 최소 개수의 &lsquo;SAFE ZONE&rsquo;을 만들려 한다.&nbsp;</p>
 
-<p>성우가 설정한 방향 지도가 주어졌을 때 재훈이를 도와서 영과일 회원들이 지도 어느 구역에 있더라도 성우가 피리를 불 때 &lsquo;SAFE ZONE&rsquo;에 들어갈 수 있게 하는 &lsquo;SAFE ZONE&rsquo;의 최소 개수를 출력하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>성우가 설정한 방향 지도가 주어졌을 때 재훈이를 도와서 영과일 회원들이 지도 어느 구역에 있더라도 성우가 피리를 불 때 &lsquo;SAFE ZONE&rsquo;에 들어갈 수 있게 하는 &lsquo;SAFE ZONE&rsquo;의 최소 개수를 출력하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫 번째 줄에 지도의 행의 수를 나타내는 N(1&nbsp;&le; N &le; 1,000)과 지도의 열의 수를 나타내는 M(1&nbsp;&le; M &le; 1,000)이 주어진다.</p>
+<p>첫 번째 줄에 지도의 행의 수를 나타내는 N(1&nbsp;&le; N &le; 1,000)과 지도의 열의 수를 나타내는 M(1&nbsp;&le; M &le; 1,000)이 주어진다.</p>
 
 <p>두 번째 줄부터 N개의 줄에 지도의 정보를 나타내는 길이가 M인 문자열이 주어진다.</p>
 
-<p>지도 밖으로 나가는 방향의 입력은 주어지지 않는다.</p>
-
-					</div>
+<p>지도 밖으로 나가는 방향의 입력은 주어지지 않는다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>첫 번째 줄에 &lsquo;SAFE ZONE&rsquo;의 최소 개수를 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>첫 번째 줄에 &lsquo;SAFE ZONE&rsquo;의 최소 개수를 출력한다.</p>
 
 ## 예제
 
@@ -56,9 +42,3 @@ RRRU
 ```
 2
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

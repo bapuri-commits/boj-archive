@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>JOI Kingdom is famous for producing gold. In JOI Kingdom, once in every year, they use a bulldozer to mine gold.</p>
+<p>JOI Kingdom is famous for producing gold. In JOI Kingdom, once in every year, they use a bulldozer to mine gold.</p>
 
 <p>The land of JOI Kingdom is described as a plane with xy-coordinates. There are N spots in the land. The i-th spot (1 &le; i &le; N) is (X<sub>i</sub>, Y<sub>i</sub>). Each spot has either gold or rock, but not both.</p>
 
@@ -17,48 +16,38 @@
 
 <p>The profit of JOI Kingdom is the total value of gold in the area for mining minus the total cost to discard rock in the same area. We want to maximize the profit of JOI Kingdom.</p>
 
-<p>Write a program which calculates the maximum profit of JOI Kingdom.</p>
-
-				</div>
+<p>Write a program which calculates the maximum profit of JOI Kingdom.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>Read the following data from the standard input.</p>
+<p>Read the following data from the standard input.</p>
 
 <ul>
-	<li>The first line of input contains an integer N, the number of spots where we can take gold or rock.</li>
-	<li>The i-th line (1 &le; i &le; N) of the following N lines contains three space separated integers X<sub>i</sub>, Y<sub>i</sub>, W<sub>i</sub>.
-	<ul>
-		<li>If W<sub>i</sub> &ge; 1, the i-th spot (X<sub>i</sub>, Y<sub>i</sub>) has gold. When we mine it once, we obtain gold of value V<sub>i</sub> = W<sub>i</sub>.</li>
-		<li>If W<sub>i</sub> &le; &minus;1, the i-th spot (X<sub>i</sub>, Y<sub>i</sub>) has rock. When we mine it once, we obtain rock, and the cost to discard it is C<sub>i</sub> = &minus;W<sub>i</sub>.</li>
-		<li>W<sub>i</sub> &ne; 0 is satisfied.</li>
-	</ul>
-	</li>
+<li>The first line of input contains an integer N, the number of spots where we can take gold or rock.</li>
+<li>The i-th line (1 &le; i &le; N) of the following N lines contains three space separated integers X<sub>i</sub>, Y<sub>i</sub>, W<sub>i</sub>.
+<ul>
+<li>If W<sub>i</sub> &ge; 1, the i-th spot (X<sub>i</sub>, Y<sub>i</sub>) has gold. When we mine it once, we obtain gold of value V<sub>i</sub> = W<sub>i</sub>.</li>
+<li>If W<sub>i</sub> &le; &minus;1, the i-th spot (X<sub>i</sub>, Y<sub>i</sub>) has rock. When we mine it once, we obtain rock, and the cost to discard it is C<sub>i</sub> = &minus;W<sub>i</sub>.</li>
+<li>W<sub>i</sub> &ne; 0 is satisfied.</li>
 </ul>
-
-					</div>
+</li>
+</ul>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>Write one line to the standard output. The output contains the maximum profit of JOI Kingdom.</p>
-
-					</div>
+<p>Write one line to the standard output. The output contains the maximum profit of JOI Kingdom.</p>
 
 ## 제한
 
-<div id="problem_limit" class="problem-text">
-			<p>All input data satisfy the following conditions.</p>
+<p>All input data satisfy the following conditions.</p>
 
 <ul>
-	<li>1 &le; N &le; 2 000.</li>
-	<li>&minus;1 000 000 000 &le; X<sub>i</sub> &le; 1 000 000 000 (1 &le; i &le; N).</li>
-	<li>&minus;1 000 000 000 &le; Y<sub>i</sub> &le; 1 000 000 000 (1 &le; i &le; N).</li>
-	<li>1 &le; |W<sub>i</sub>| &le; 1 000 000 000.</li>
-	<li>(X<sub>i</sub>, Y<sub>i</sub>) &ne; (X<sub>j</sub>, Y<sub>j</sub>) (1 &le; i &lt; j &le; N).</li>
-</ul>
-			</div>
+<li>1 &le; N &le; 2 000.</li>
+<li>&minus;1 000 000 000 &le; X<sub>i</sub> &le; 1 000 000 000 (1 &le; i &le; N).</li>
+<li>&minus;1 000 000 000 &le; Y<sub>i</sub> &le; 1 000 000 000 (1 &le; i &le; N).</li>
+<li>1 &le; |W<sub>i</sub>| &le; 1 000 000 000.</li>
+<li>(X<sub>i</sub>, Y<sub>i</sub>) &ne; (X<sub>j</sub>, Y<sub>j</sub>) (1 &le; i &lt; j &le; N).</li>
+</ul>
 
 ## 예제
 
@@ -154,9 +143,3 @@
 ```
 107
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

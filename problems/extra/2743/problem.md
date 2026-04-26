@@ -6,29 +6,15 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>알파벳으로만 이루어진 단어를 입력받아, 그 길이를 출력하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>알파벳으로만 이루어진 단어를 입력받아, 그 길이를 출력하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 영어 소문자와 대문자로만 이루어진 단어가 주어진다. 단어의 길이는 최대 100이다.</p>
-
-					</div>
+<p>첫째 줄에 영어 소문자와 대문자로만 이루어진 단어가 주어진다. 단어의 길이는 최대 100이다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>첫째 줄에 입력으로 주어진 단어의 길이를 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>첫째 줄에 입력으로 주어진 단어의 길이를 출력한다.</p>
 
 ## 예제
 
@@ -43,9 +29,3 @@ pulljima
 ```
 8
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

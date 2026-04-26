@@ -6,29 +6,15 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>자연수 \(N\)과 정수 \(K\)가 주어졌을 때 이항 계수 \(\binom{N}{K}\)를&nbsp;구하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>자연수 \(N\)과 정수 \(K\)가 주어졌을 때 이항 계수 \(\binom{N}{K}\)를&nbsp;구하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 \(N\)과 \(K\)가 주어진다. (1 &le; \(N\) &le; 10, 0 &le; \(K\) &le; \(N\))</p>
-
-					</div>
+<p>첫째 줄에 \(N\)과 \(K\)가 주어진다. (1 &le; \(N\) &le; 10, 0 &le; \(K\) &le; \(N\))</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>&nbsp;\(\binom{N}{K}\)를&nbsp;출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>&nbsp;\(\binom{N}{K}\)를&nbsp;출력한다.</p>
 
 ## 예제
 
@@ -43,9 +29,3 @@
 ```
 10
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

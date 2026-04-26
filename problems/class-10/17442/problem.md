@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p><strong>3분 그래프</strong>라는 음식을 아는가? 3분 그래프는 서울대학교 컴퓨터공학부 학생들의 지친 심신을 위로해주는 보양식으로, 이름에서 알 수 있듯 간편한 조리 방식과 깊은 풍미를 가지고 있어 널리 사랑받는 음식이다. 유향맛, 무향맛, 완전맛, 트리맛 등 다양한 맛이 출시되어 있어서 골라 먹는 재미도 있다. SNUPS의 회장인 동현이도 역시 3분 그래프를 좋아하는데, 동현이가 가장 좋아하는 맛은 <strong>평면맛</strong>이라고 한다.</p>
+<p><strong>3분 그래프</strong>라는 음식을 아는가? 3분 그래프는 서울대학교 컴퓨터공학부 학생들의 지친 심신을 위로해주는 보양식으로, 이름에서 알 수 있듯 간편한 조리 방식과 깊은 풍미를 가지고 있어 널리 사랑받는 음식이다. 유향맛, 무향맛, 완전맛, 트리맛 등 다양한 맛이 출시되어 있어서 골라 먹는 재미도 있다. SNUPS의 회장인 동현이도 역시 3분 그래프를 좋아하는데, 동현이가 가장 좋아하는 맛은 <strong>평면맛</strong>이라고 한다.</p>
 
 <p style="margin-top: 15px;"><img alt="alt text" src="https://upload.acmicpc.net/e9f34ce2-0c41-4255-b9ad-d2a516e39d06/-/preview/" style="display: block; margin-left: auto; margin-right: auto; width: 100%; max-width: 300px;" /></p>
 
@@ -23,34 +22,21 @@
 
 <p>분할 지점을 어떻게 잡느냐에 따라 그래프의 연결 성분이 몇 개가 되는지, 즉 그래프가 총 몇 조각으로 잘리게 되는지가 달라질 텐데, 동현이는 <span style="font-style: italic;">Q</span>개의 실험을 각각 독립적으로 수행한 뒤 가장 자신의 마음에 들게 조각이 나뉘는 분할 방식을 고르려고 한다.</p>
 
-<p>아쉽게도 동현이는 3분 그래프 평면맛을 <span style="font-style: italic;">Q</span>개나 살 만큼 부자가 아니었기 때문에 SNUPC를 치러 온 여러분에게 실험을 대신 해 달라고 맡기려고 한다. 동현이가 맛있는 3분 그래프를 즐길 수 있도록 도와주자!</p>
-
-				</div>
+<p>아쉽게도 동현이는 3분 그래프 평면맛을 <span style="font-style: italic;">Q</span>개나 살 만큼 부자가 아니었기 때문에 SNUPC를 치러 온 여러분에게 실험을 대신 해 달라고 맡기려고 한다. 동현이가 맛있는 3분 그래프를 즐길 수 있도록 도와주자!</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫 번째 줄에 3분 그래프의 정점 수 <span style="font-style: italic;">N</span>, 간선 수 <span style="font-style: italic;">M</span>, 동현이가 궁금한 계획의 수 <span style="font-style: italic;">Q</span>가 주어진다. (2 &le; <span style="font-style: italic;">N</span> &le; 100,000, 1 &le; <span style="font-style: italic;">M</span> &le; 200,000, 1 &le; <span style="font-style: italic;">Q</span> &le; 200,000)</p>
+<p>첫 번째 줄에 3분 그래프의 정점 수 <span style="font-style: italic;">N</span>, 간선 수 <span style="font-style: italic;">M</span>, 동현이가 궁금한 계획의 수 <span style="font-style: italic;">Q</span>가 주어진다. (2 &le; <span style="font-style: italic;">N</span> &le; 100,000, 1 &le; <span style="font-style: italic;">M</span> &le; 200,000, 1 &le; <span style="font-style: italic;">Q</span> &le; 200,000)</p>
 
 <p>다음 <span style="font-style: italic;">N</span>개의 줄에 각 정점의 좌표 <span style="font-style: italic;">x</span>, <span style="font-style: italic;">y</span>가 정점 번호 순서대로 주어진다. 모든 정점의 좌표는 서로 다르다. (1 &le; <span style="font-style: italic;">x</span> &le; 10<sup>9</sup>, 1 &le; <span style="font-style: italic;">y</span> &le; 10<sup>9</sup>)</p>
 
 <p>다음 <span style="font-style: italic;">M</span>개의 줄에 각 간선이 잇는 두 정점의 번호 <span style="font-style: italic;">U</span>, <span style="font-style: italic;">V</span>가 주어진다. 각 간선은 서로 다른 두 정점을 연결하며, 같은 정점 쌍을 잇는 간선은 최대 하나 있다. 각 간선은 양 끝점을 제외하고 다른 간선과 만나지 않는다. 주어지는 그래프는 연결 그래프이다. (1 &le; <span style="font-style: italic;">U</span> &le; <span style="font-style: italic;">N</span>, 1 &le; <span style="font-style: italic;">V</span> &le; <span style="font-style: italic;">N</span>, <span style="font-style: italic;">U&nbsp;</span>&ne;&nbsp;<span style="font-style: italic;">V</span>)</p>
 
-<p>다음 <span style="font-style: italic;">Q</span>개의 줄에 동현이가 준비한 실험 각각을 나타내는 두 수 <span style="font-style: italic;">A</span>, <span style="font-style: italic;">B</span>가 주어진다. 이는 <span style="font-style: italic;">x</span>=<span style="font-style: italic;">A</span>, <span style="font-style: italic;">x</span>=<span style="font-style: italic;">B</span>의 두 직선으로 그래프를 자른다는 뜻이다. 각 직선은 정점을 지나지 않으며, 적어도 하나의 간선을 지난다. (1 &le; <span style="font-style: italic;">A&nbsp;</span>&lt;&nbsp;<span style="font-style: italic;">B</span> &le; 10<sup>9</sup>)</p>
-
-					</div>
+<p>다음 <span style="font-style: italic;">Q</span>개의 줄에 동현이가 준비한 실험 각각을 나타내는 두 수 <span style="font-style: italic;">A</span>, <span style="font-style: italic;">B</span>가 주어진다. 이는 <span style="font-style: italic;">x</span>=<span style="font-style: italic;">A</span>, <span style="font-style: italic;">x</span>=<span style="font-style: italic;">B</span>의 두 직선으로 그래프를 자른다는 뜻이다. 각 직선은 정점을 지나지 않으며, 적어도 하나의 간선을 지난다. (1 &le; <span style="font-style: italic;">A&nbsp;</span>&lt;&nbsp;<span style="font-style: italic;">B</span> &le; 10<sup>9</sup>)</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p><span style="font-style: italic;">Q</span>개의 줄에 걸쳐, <span style="font-style: italic;">i</span>번째 줄에는 동현이가 <span style="font-style: italic;">i</span>번째 실험을 수행했을 때 3분 그래프가 총 몇 조각으로 나뉘는지 출력한다. 실험들이 서로 독립적임을 유의하라.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p><span style="font-style: italic;">Q</span>개의 줄에 걸쳐, <span style="font-style: italic;">i</span>번째 줄에는 동현이가 <span style="font-style: italic;">i</span>번째 실험을 수행했을 때 3분 그래프가 총 몇 조각으로 나뉘는지 출력한다. 실험들이 서로 독립적임을 유의하라.</p>
 
 ## 예제
 
@@ -85,9 +71,3 @@
 4
 5
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

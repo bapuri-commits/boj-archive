@@ -6,29 +6,15 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>주어진 수 N개&nbsp;중에서&nbsp;소수가 몇 개인지 찾아서 출력하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>주어진 수 N개&nbsp;중에서&nbsp;소수가 몇 개인지 찾아서 출력하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫 줄에 수의 개수 N이 주어진다. N은 100이하이다. 다음으로 N개의 수가 주어지는데 수는 1,000 이하의 자연수이다.</p>
-
-					</div>
+<p>첫 줄에 수의 개수 N이 주어진다. N은 100이하이다. 다음으로 N개의 수가 주어지는데 수는 1,000 이하의 자연수이다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>주어진 수들 중 소수의 개수를 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>주어진 수들 중 소수의 개수를 출력한다.</p>
 
 ## 예제
 
@@ -44,9 +30,3 @@
 ```
 3
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

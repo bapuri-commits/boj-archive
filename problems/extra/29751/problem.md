@@ -6,31 +6,17 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>양의 정수 $W$, $H$가 주어진다. 밑변의 길이가 $W$이고, 높이가 $H$인 삼각형의 넓이를 구하시오.</p>
+<p>양의 정수 $W$, $H$가 주어진다. 밑변의 길이가 $W$이고, 높이가 $H$인 삼각형의 넓이를 구하시오.</p>
 
-<p style="text-align:center;max-width:500px; margin: 0 auto"><img alt="" src="https://upload.acmicpc.net/f24ae595-16ac-45e7-9c86-60216c7bc7a9/-/preview/" style="height: auto; width: 500px;" /></p>
-
-				</div>
+<p style="text-align:center;max-width:500px; margin: 0 auto"><img alt="" src="https://upload.acmicpc.net/f24ae595-16ac-45e7-9c86-60216c7bc7a9/-/preview/" style="height: auto; width: 500px;" /></p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>정수 $W$, $H$가 공백으로 구분되어 주어진다. $(1 \le W, H \le 100)$</p>
-
-					</div>
+<p>정수 $W$, $H$가 공백으로 구분되어 주어진다. $(1 \le W, H \le 100)$</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>밑변의 길이가 $W$이고, 높이가 $H$인 삼각형의 넓이를 출력한다. <strong>넓이는 항상 소수점 아래 첫 번째 자리까지 출력한다.</strong></p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>밑변의 길이가 $W$이고, 높이가 $H$인 삼각형의 넓이를 출력한다. <strong>넓이는 항상 소수점 아래 첫 번째 자리까지 출력한다.</strong></p>
 
 ## 예제
 
@@ -57,9 +43,3 @@
 ```
 3.0
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>Jim, working for a railroad company, is responsible for planning a new tourist train service. He is sure that the train route along a scenic valley will arise a big boom, but not quite sure how big the boom will be.</p>
+<p>Jim, working for a railroad company, is responsible for planning a new tourist train service. He is sure that the train route along a scenic valley will arise a big boom, but not quite sure how big the boom will be.</p>
 
 <p>A market survey was ordered and Jim has just received an estimated list of passengers&rsquo; travel sections. Based on the list, he&rsquo;d like to estimate the minimum number of train seats that meets the demand.</p>
 
@@ -43,14 +42,11 @@
 
 <p style="text-align:center"><img alt="" src="https://onlinejudgeimages.s3-ap-northeast-1.amazonaws.com/problem/15337/4.png" style="height:92px; width:417px" /></p>
 
-<p style="text-align:center">Figure I.3. Tight assignment to two seats</p>
-
-				</div>
+<p style="text-align:center">Figure I.3. Tight assignment to two seats</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>The input consists of a single test case of the following format.</p>
+<p>The input consists of a single test case of the following format.</p>
 
 <pre>
 n
@@ -60,21 +56,11 @@ a<sub>1</sub> b<sub>1</sub>
 .
 a<sub>n</sub> b<sub>n</sub></pre>
 
-<p>Here, the first line has an integer n, the number of the passengers in the estimated list of passengers&rsquo; travel sections (1 &le; n &le; 200 000). The stations are numbered starting from 1 in their order along the route. Each of the following n lines describes the travel for each passenger by two integers, the boarding and the alighting station numbers, a<sub>i</sub> and b<sub>i</sub>, respectively (1 &le; a<sub>i</sub> &lt; b<sub>i</sub> &le; 100 000). Note that more than one passenger in the list may have the same boarding and alighting stations.</p>
-
-					</div>
+<p>Here, the first line has an integer n, the number of the passengers in the estimated list of passengers&rsquo; travel sections (1 &le; n &le; 200 000). The stations are numbered starting from 1 in their order along the route. Each of the following n lines describes the travel for each passenger by two integers, the boarding and the alighting station numbers, a<sub>i</sub> and b<sub>i</sub>, respectively (1 &le; a<sub>i</sub> &lt; b<sub>i</sub> &le; 100 000). Note that more than one passenger in the list may have the same boarding and alighting stations.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>Two integers s1 and s2 should be output in a line in this order, separated by a space. s1 and s2 are the numbers of seats required under the policy-1 and -2, respectively.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>Two integers s1 and s2 should be output in a line in this order, separated by a space. s1 and s2 are the numbers of seats required under the policy-1 and -2, respectively.</p>
 
 ## 예제
 
@@ -131,9 +117,3 @@ a<sub>n</sub> b<sub>n</sub></pre>
 ```
 6 5
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

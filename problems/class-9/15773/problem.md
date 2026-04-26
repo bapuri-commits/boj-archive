@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p style="text-align: center;"><img alt="" src="https://onlinejudgeimages.s3-ap-northeast-1.amazonaws.com/problem/15773/touch.jpg" style="width: 675px; height: 450px;" /></p>
+<p style="text-align: center;"><img alt="" src="https://onlinejudgeimages.s3-ap-northeast-1.amazonaws.com/problem/15773/touch.jpg" style="width: 675px; height: 450px;" /></p>
 
 <p style="text-align: center;">사진: 풍선으로 하늘에 띄운 집. 2018 KAIST RUN Spring Contest 포스터에도 사용된 사진이다.</p>
 
@@ -21,35 +20,25 @@
 
 <p>당신의 여정은 고도 0에서 출발한다. 부풀어 있는 풍선이 2개 이상이면 집이 너무 빠른 속도로 상승할 수 있으니, 당신은 하나의 풍선을 불어서 지붕에 매단 후, 풍선이 터질 때가지 고도를 상승시키고, 터진 이후에 또 하나의 풍선을 불어서 터질 때까지 고도를 상승시키는 것을 반복해서 집을 띄울 예정이다. 편의상 터진 이후 풍선을 매다는 동안의 고도 변화는 없다고 가정한다. (즉, 풍선만이 유일하게 고도를 바꿀 수 있다.)</p>
 
-<p>최종 고도는 어느 위치던 간에 상관 없으나, 하나의 풍선은 터지기 전 까지 일정한 거리를 움직일 수 있으니, 최대한 많은 풍선을 터뜨리는 것이 좋다. 고로 당신은 터뜨릴 수 있는 풍선의 최대 개수를 계산한 후, 정말 KAIST로의 여행을 떠날 수 있는지를 계산해 보려고 한다. 100년 전의 ICPC 경험이, 이 문제를 해결하는 데 정말 도움을 줄 수 있을까?</p>
-
-				</div>
+<p>최종 고도는 어느 위치던 간에 상관 없으나, 하나의 풍선은 터지기 전 까지 일정한 거리를 움직일 수 있으니, 최대한 많은 풍선을 터뜨리는 것이 좋다. 고로 당신은 터뜨릴 수 있는 풍선의 최대 개수를 계산한 후, 정말 KAIST로의 여행을 떠날 수 있는지를 계산해 보려고 한다. 100년 전의 ICPC 경험이, 이 문제를 해결하는 데 정말 도움을 줄 수 있을까?</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫 번째 줄에 풍선의 개수 <em>N</em>이 주어진다.</p>
+<p>첫 번째 줄에 풍선의 개수 <em>N</em>이 주어진다.</p>
 
-<p>이후 <em>N</em>개의 줄의 <em>i</em>번째 줄에는 풍선의 고도 제한 <em>L<sub>i</sub></em>와 풍선의 용량 <em>D<sub>i</sub></em>를 의미하는 정수 2개가 공백으로 구분되어 주어진다.</p>
-
-					</div>
+<p>이후 <em>N</em>개의 줄의 <em>i</em>번째 줄에는 풍선의 고도 제한 <em>L<sub>i</sub></em>와 풍선의 용량 <em>D<sub>i</sub></em>를 의미하는 정수 2개가 공백으로 구분되어 주어진다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>터뜨릴 수 있는 풍선의 최대 개수를 출력하여라.</p>
-
-					</div>
+<p>터뜨릴 수 있는 풍선의 최대 개수를 출력하여라.</p>
 
 ## 제한
 
-<div id="problem_limit" class="problem-text">
-			<ul>
-	<li>1 &le; <em>N</em> &le; 250,000</li>
-	<li>0 &le; <em>L<sub>i</sub></em> &le; 10<sup>15</sup></li>
-	<li>1 &le; <em>D<sub>i</sub></em> &le; 10<sup>9</sup></li>
-</ul>
-			</div>
+<ul>
+<li>1 &le; <em>N</em> &le; 250,000</li>
+<li>0 &le; <em>L<sub>i</sub></em> &le; 10<sup>15</sup></li>
+<li>1 &le; <em>D<sub>i</sub></em> &le; 10<sup>9</sup></li>
+</ul>
 
 ## 예제
 
@@ -83,9 +72,3 @@
 ```
 1
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

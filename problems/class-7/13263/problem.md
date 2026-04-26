@@ -6,35 +6,21 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>높이가 a<sub>1</sub>, a<sub>2</sub>, ..., a<sub>n</sub>인 나무 n개를 전기톱을 이용해서 자르려고 한다.</p>
+<p>높이가 a<sub>1</sub>, a<sub>2</sub>, ..., a<sub>n</sub>인 나무 n개를 전기톱을 이용해서 자르려고 한다.</p>
 
 <p>i번 나무에 전기톱을 사용할 때 마다 그 나무의 높이는 1만큼 감소한다. 전기톱은 사용할 때 마다 충전해야 한다. 전기톱을 충전하는 비용은 완전히 자른 나무의 번호에 영향을 받는다. 즉, 높이가 0이 되어버린 나무의 번호에 영향을 받는다. 완전히 잘려진 나무의 번호 중 최댓값이 i이면, 전기톱을 충전하는 비용은 b<sub>i</sub>이다. 완전히 잘려진 나무가 없다면 전기톱은 충전할 수가 없다. 가장 처음에 전기톱은 충전되어져 있다.</p>
 
-<p>나무의 높이 a<sub>i</sub>와 각각의 나무에 대한 충전 비용 b<sub>i</sub>가 주어졌을 때, 모든 나무를 완전히 자르는데 (높이를 0으로 만드는데) 필요한 충전 비용의 최솟값을 구하는 프로그램을 작성하시오.&nbsp;</p>
-
-				</div>
+<p>나무의 높이 a<sub>i</sub>와 각각의 나무에 대한 충전 비용 b<sub>i</sub>가 주어졌을 때, 모든 나무를 완전히 자르는데 (높이를 0으로 만드는데) 필요한 충전 비용의 최솟값을 구하는 프로그램을 작성하시오.&nbsp;</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 n(1 &le; n &le; 100,000)이 주어진다. 둘째 줄에는 a<sub>1</sub>, a<sub>2</sub>, ..., a<sub>n</sub>이, 셋째 줄에는 b<sub>1</sub>, b<sub>2</sub>, ..., b<sub>n</sub>이 주어진다. (1 &le; a<sub>i</sub> &le; 10<sup>9</sup>, 0 &le; b<sub>i</sub> &le; 10<sup>9</sup>)</p>
+<p>첫째 줄에 n(1 &le; n &le; 100,000)이 주어진다. 둘째 줄에는 a<sub>1</sub>, a<sub>2</sub>, ..., a<sub>n</sub>이, 셋째 줄에는 b<sub>1</sub>, b<sub>2</sub>, ..., b<sub>n</sub>이 주어진다. (1 &le; a<sub>i</sub> &le; 10<sup>9</sup>, 0 &le; b<sub>i</sub> &le; 10<sup>9</sup>)</p>
 
-<p>a<sub>1</sub> = 1이고, b<sub>n</sub> = 0이며, a<sub>1</sub> &lt; a<sub>2</sub> &lt; ... &lt; a<sub>n</sub>, b<sub>1</sub> &gt; b<sub>2</sub> &gt; ... &gt; b<sub>n</sub>을 만족한다.</p>
-
-					</div>
+<p>a<sub>1</sub> = 1이고, b<sub>n</sub> = 0이며, a<sub>1</sub> &lt; a<sub>2</sub> &lt; ... &lt; a<sub>n</sub>, b<sub>1</sub> &gt; b<sub>2</sub> &gt; ... &gt; b<sub>n</sub>을 만족한다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>나무를 완전히 자르는 충전 비용의 최솟값을 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>나무를 완전히 자르는 충전 비용의 최솟값을 출력한다.</p>
 
 ## 예제
 
@@ -65,9 +51,3 @@
 ```
 138
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

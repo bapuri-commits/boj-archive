@@ -6,31 +6,17 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>세준이는 어떤 문자열을 팰린드롬으로 분할하려고 한다. 예를 들어, ABACABA를 팰린드롬으로 분할하면, {A, B, A, C, A, B, A}, {A, BACAB, A}, {ABA, C, ABA}, {ABACABA}등이 있다.</p>
+<p>세준이는 어떤 문자열을 팰린드롬으로 분할하려고 한다. 예를 들어, ABACABA를 팰린드롬으로 분할하면, {A, B, A, C, A, B, A}, {A, BACAB, A}, {ABA, C, ABA}, {ABACABA}등이 있다.</p>
 
-<p>분할의 개수의 최솟값을 출력하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>분할의 개수의 최솟값을 출력하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 문자열이 주어진다. 이 문자열은 알파벳 대문자로만 이루어져 있고, 최대 길이는 2,500이다.</p>
-
-					</div>
+<p>첫째 줄에 문자열이 주어진다. 이 문자열은 알파벳 대문자로만 이루어져 있고, 최대 길이는 2,500이다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>첫째 줄에 팰린드롬 분할의 개수의 최솟값을 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>첫째 줄에 팰린드롬 분할의 개수의 최솟값을 출력한다.</p>
 
 ## 예제
 
@@ -81,9 +67,3 @@ QWERTYTREWQWERT
 ```
 5
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

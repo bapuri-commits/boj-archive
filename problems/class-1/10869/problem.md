@@ -6,29 +6,15 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>두 자연수 A와 B가 주어진다. 이때, A+B, A-B, A*B, A/B(몫), A%B(나머지)를 출력하는 프로그램을 작성하시오.&nbsp;</p>
-
-				</div>
+<p>두 자연수 A와 B가 주어진다. 이때, A+B, A-B, A*B, A/B(몫), A%B(나머지)를 출력하는 프로그램을 작성하시오.&nbsp;</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>두 자연수 A와 B가 주어진다. (1 &le; A,&nbsp;B &le; 10,000)</p>
-
-					</div>
+<p>두 자연수 A와 B가 주어진다. (1 &le; A,&nbsp;B &le; 10,000)</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>첫째 줄에 A+B, 둘째 줄에 A-B, 셋째 줄에 A*B, 넷째 줄에 A/B, 다섯째 줄에 A%B를 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>첫째 줄에 A+B, 둘째 줄에 A-B, 셋째 줄에 A*B, 넷째 줄에 A/B, 다섯째 줄에 A%B를 출력한다.</p>
 
 ## 예제
 
@@ -47,9 +33,3 @@
 2
 1
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

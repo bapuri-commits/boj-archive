@@ -6,29 +6,15 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>예제를 보고 규칙을 유추한 뒤에 별을 찍어 보세요.</p>
-
-				</div>
+<p>예제를 보고 규칙을 유추한 뒤에 별을 찍어 보세요.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 N이 주어진다. N은 항상 3&times;2<sup>k</sup>&nbsp;수이다. (3, 6, 12, 24, 48, ...) (0 &le; k &le; 10, k는 정수)</p>
-
-					</div>
+<p>첫째 줄에 N이 주어진다. N은 항상 3&times;2<sup>k</sup>&nbsp;수이다. (3, 6, 12, 24, 48, ...) (0 &le; k &le; 10, k는 정수)</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>첫째 줄부터 N번째 줄까지 별을 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>첫째 줄부터 N번째 줄까지 별을 출력한다.</p>
 
 ## 예제
 
@@ -66,9 +52,3 @@
  * *   * *   * *   * *   * *   * *   * *   * *  
 ***** ***** ***** ***** ***** ***** ***** *****
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

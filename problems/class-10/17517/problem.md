@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p style="text-align: center;"><img alt="" height="75%" src="https://upload.acmicpc.net/e7c14ed6-25a3-4970-ba93-eeebb847eb42/-/preview/" width="75%" /></p>
+<p style="text-align: center;"><img alt="" height="75%" src="https://upload.acmicpc.net/e7c14ed6-25a3-4970-ba93-eeebb847eb42/-/preview/" width="75%" /></p>
 
 <p style="text-align: center;"><em>Figure 1. Gapcheon and an Expo bridge in a cloudy day</em></p>
 
@@ -26,32 +25,19 @@
 
 <p>However, too many lightings will annoy the residents at midnight. To address this issue, the council decided to make some regulations: for every arc between two adjacent points, there should be at most $k$ lighted bridges visible from there. We call a line segment <strong>visible</strong>&nbsp;from an arc connecting $i, i+1$, when one endpoint of the segment has an index at most $i$, and another endpoint of the segment has an index at least $i+1$.</p>
 
-<p>The city council wants to consider the tradeoff between light pollution and the night view, so you should provide the maximum possible sum of aesthetical value, for all integers $1 \le k \le N$.</p>
-
-				</div>
+<p>The city council wants to consider the tradeoff between light pollution and the night view, so you should provide the maximum possible sum of aesthetical value, for all integers $1 \le k \le N$.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>The first line contains an integer $N$. ($1 \le N \le 250\,000$)</p>
+<p>The first line contains an integer $N$. ($1 \le N \le 250\,000$)</p>
 
 <p>The next $N$ lines contain three integers $S_i, E_i, V_i$, which denotes there is a straight line bridge connecting points $S_i, E_i$, and having aesthetic value $V_i$. ($1 \le S_i &lt; E_i \le 10^6, 1 \le V_i \le 10^9$).</p>
 
-<p>It&#39;s guaranteed that no lines connect the same pair of points, and no two different line segments cross.</p>
-
-					</div>
+<p>It&#39;s guaranteed that no lines connect the same pair of points, and no two different line segments cross.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>Print $N$ integers separated by a space. The $i$-th integer ($1 \le i \le N$) should be the answer if $k = i$.&nbsp;</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>Print $N$ integers separated by a space. The $i$-th integer ($1 \le i \le N$) should be the answer if $k = i$.&nbsp;</p>
 
 ## 예제
 
@@ -91,14 +77,11 @@
 
 ## 힌트
 
-<div id="problem_hint" class="problem-text">
-				<p style="text-align: center;"><img alt="" height="75%" src="https://upload.acmicpc.net/23f527e3-752a-4e3f-b2f9-8c0434985892/-/preview/" width="75%" /></p>
+<p style="text-align: center;"><img alt="" height="75%" src="https://upload.acmicpc.net/23f527e3-752a-4e3f-b2f9-8c0434985892/-/preview/" width="75%" /></p>
 
 <p style="text-align: center;"><em>Figure 4. Depiction of Sample Input 1.</em></p>
 
 <p>&nbsp;</p>
 
 <p>Copyright notice for <em>Figure 1</em>:<em>사진제공(한국관광공사 김지호)-한국관광공사</em><br />
-&nbsp;</p>
-
-				</div>
+&nbsp;</p>

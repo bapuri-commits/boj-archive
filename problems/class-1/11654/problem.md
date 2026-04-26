@@ -6,29 +6,15 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>알파벳 소문자, 대문자, 숫자 0-9중 하나가 주어졌을 때, 주어진 글자의 아스키 코드값을 출력하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>알파벳 소문자, 대문자, 숫자 0-9중 하나가 주어졌을 때, 주어진 글자의 아스키 코드값을 출력하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>알파벳 소문자, 대문자, 숫자 0-9 중 하나가 첫째 줄에 주어진다.</p>
-
-					</div>
+<p>알파벳 소문자, 대문자, 숫자 0-9 중 하나가 첫째 줄에 주어진다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>입력으로 주어진 글자의 아스키 코드 값을 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>입력으로 주어진 글자의 아스키 코드 값을 출력한다.</p>
 
 ## 예제
 
@@ -103,9 +89,3 @@ z
 ```
 122
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

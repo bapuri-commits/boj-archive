@@ -6,21 +6,17 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>Mr. JOI has a huge desk in his collection room, and there are a number of rare coins on it. To clean up the desk, he is going to rearrange the coins.</p>
+<p>Mr. JOI has a huge desk in his collection room, and there are a number of rare coins on it. To clean up the desk, he is going to rearrange the coins.</p>
 
 <p>The desk can be regarded as a 2 000 000 001 &times; 2 000 000 001 grid. The columns are numbered from &minus;1 000 000 000 through 1 000 000 000 from left to right, and the rows are numbered from &minus;1 000 000 000 through 1 000 000 000 from bottom to top. The cell with the column number x and the row number y is denoted by (x, y).</p>
 
 <p>There are 2N coins. Currently, the i-th coin (1 &le; i &le; 2N) is placed at the cell (X<sub>i</sub>, Y<sub>i</sub>). Mr. JOI&rsquo;s goal is to place a coin on each cell (x, y) with 1 &le; x &le; N and 1 &le; y &le; 2. In order not to hurt the coins, the only operation he can perform is to choose a coin and move it to one of the neighboring cells (a cell neighbors another if and only if they share an edge). It is allowed that multiple coins are placed on a cell at some point. He wants to achieve the goal with as few operations as possible.</p>
 
-<p>Write a program which, given the number of coins and the cells where the coins are currently placed, calculates the minimum number of operations needed to achieve the goal.</p>
-
-				</div>
+<p>Write a program which, given the number of coins and the cells where the coins are currently placed, calculates the minimum number of operations needed to achieve the goal.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>Read the following data from the standard input.</p>
+<p>Read the following data from the standard input.</p>
 
 <pre>
 N
@@ -28,26 +24,19 @@ X<sub>1</sub> Y<sub>1</sub>
 .
 .
 .
-X<sub>2N</sub> Y<sub>2N</sub></pre>
-
-					</div>
+X<sub>2N</sub> Y<sub>2N</sub></pre>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>Write one line to the standard output. The output should contain the minimum number of operations needed to achieve the goal.</p>
-
-					</div>
+<p>Write one line to the standard output. The output should contain the minimum number of operations needed to achieve the goal.</p>
 
 ## 제한
 
-<div id="problem_limit" class="problem-text">
-			<ul>
-	<li>1 &le; N &le; 100 000.</li>
-	<li>&minus;1 000 000 000 &le; X<sub>i</sub> &le; 1 000 000 000 (1 &le; i &le; 2N).</li>
-	<li>&minus;1 000 000 000 &le; Y<sub>i</sub> &le; 1 000 000 000 (1 &le; i &le; 2N).</li>
-</ul>
-			</div>
+<ul>
+<li>1 &le; N &le; 100 000.</li>
+<li>&minus;1 000 000 000 &le; X<sub>i</sub> &le; 1 000 000 000 (1 &le; i &le; 2N).</li>
+<li>&minus;1 000 000 000 &le; Y<sub>i</sub> &le; 1 000 000 000 (1 &le; i &le; 2N).</li>
+</ul>
 
 ## 예제
 
@@ -110,9 +99,3 @@ X<sub>2N</sub> Y<sub>2N</sub></pre>
 ```
 8000000029
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

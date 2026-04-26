@@ -6,29 +6,15 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>꼬마 정민이는 이제 A + B 정도는 쉽게 계산할 수 있다. 이제 A + B + C를 계산할 차례이다!</p>
-
-				</div>
+<p>꼬마 정민이는 이제 A + B 정도는 쉽게 계산할 수 있다. 이제 A + B + C를 계산할 차례이다!</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫 번째 줄에 A, B, C (1 &le; A, B, C &le; 10<sup>12</sup>)이 공백을 사이에 두고 주어진다.</p>
-
-					</div>
+<p>첫 번째 줄에 A, B, C (1 &le; A, B, C &le; 10<sup>12</sup>)이 공백을 사이에 두고 주어진다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>A+B+C의 값을 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>A+B+C의 값을 출력한다.</p>
 
 ## 예제
 
@@ -43,9 +29,3 @@
 ```
 7931
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

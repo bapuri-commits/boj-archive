@@ -6,31 +6,17 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>\(M\)개의 자연수 \(N\)과 정수 \(K\)가 주어졌을 때 이항 계수 \(\binom{N}{K}\)를 1,000,000,007로 나눈 나머지를 구하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>\(M\)개의 자연수 \(N\)과 정수 \(K\)가 주어졌을 때 이항 계수 \(\binom{N}{K}\)를 1,000,000,007로 나눈 나머지를 구하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 \(M\)이 주어진다. (1 &le; \(M\) &le; 100,000)</p>
+<p>첫째 줄에 \(M\)이 주어진다. (1 &le; \(M\) &le; 100,000)</p>
 
-<p>둘째 줄부터 \(M\)개의 줄에&nbsp;\(N\)과 \(K\)가 주어진다. (1 &le; \(N\) &le; 4,000,000, 0 &le; \(K\) &le; \(N\))</p>
-
-					</div>
+<p>둘째 줄부터 \(M\)개의 줄에&nbsp;\(N\)과 \(K\)가 주어진다. (1 &le; \(N\) &le; 4,000,000, 0 &le; \(K\) &le; \(N\))</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>총 \(M\)개의 줄에&nbsp;\(\binom{N}{K}\)를 1,000,000,007로 나눈 나머지를&nbsp;출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>총 \(M\)개의 줄에&nbsp;\(\binom{N}{K}\)를 1,000,000,007로 나눈 나머지를&nbsp;출력한다.</p>
 
 ## 예제
 
@@ -54,9 +40,3 @@
 184756
 1
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>신입생 현우는 알고리즘 공부가 정말 재밌다.</p>
+<p>신입생 현우는 알고리즘 공부가 정말 재밌다.</p>
 
 <p>현우는 이번에 스터디 그룹을 만들어 더욱 열심히 공부해보려 한다.</p>
 
@@ -27,35 +26,22 @@
 
 <p>현우는 조건을 만족하는 학생들의 부분집합 중 효율성이 최대가 되는 그룹을 뽑아 스터디 그룹으로 만들 생각이다.</p>
 
-<p>현우가 만들 스터디 그룹의 효율성은 얼마가 될까?</p>
-
-				</div>
+<p>현우가 만들 스터디 그룹의 효율성은 얼마가 될까?</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫 줄에 학생의 수 N, 알고리즘의 수 K, 문제에 설명한 D가 주어진다. (1 &le; N &le; 10<sup>5</sup>, 1 &le; K &le; 30, 0 &le; D &le; 10<sup>9</sup>)</p>
+<p>첫 줄에 학생의 수 N, 알고리즘의 수 K, 문제에 설명한 D가 주어진다. (1 &le; N &le; 10<sup>5</sup>, 1 &le; K &le; 30, 0 &le; D &le; 10<sup>9</sup>)</p>
 
 <p>이어 N명의 학생에 대한 정보가 아래와 같이 주어진다.</p>
 
 <ul>
-	<li>M d (0 &le; M &le; K, 0 &le; d &le; 10<sup>9</sup>): 해당 학생이 알고 있는 알고리즘의 수, 해당 학생의 실력</li>
-	<li>다음 줄에, M개의 정수 A<sub>i</sub>: 해당 학생이 알고 있는 알고리즘들 (1 &le; A<sub>i</sub> &le; K)</li>
-</ul>
-
-					</div>
+<li>M d (0 &le; M &le; K, 0 &le; d &le; 10<sup>9</sup>): 해당 학생이 알고 있는 알고리즘의 수, 해당 학생의 실력</li>
+<li>다음 줄에, M개의 정수 A<sub>i</sub>: 해당 학생이 알고 있는 알고리즘들 (1 &le; A<sub>i</sub> &le; K)</li>
+</ul>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>가장 효율성이 높은 그룹의 효율성을 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>가장 효율성이 높은 그룹의 효율성을 출력한다.</p>
 
 ## 예제
 
@@ -76,9 +62,3 @@
 ```
 4
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

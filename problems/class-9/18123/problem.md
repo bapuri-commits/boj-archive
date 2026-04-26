@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p style="text-align: center;"><img alt="" src="https://upload.acmicpc.net/0552deb0-f5fe-4ae9-96b0-73f4e6f8989f/-/preview/" style="height: 216px; width: 400px;" /></p>
+<p style="text-align: center;"><img alt="" src="https://upload.acmicpc.net/0552deb0-f5fe-4ae9-96b0-73f4e6f8989f/-/preview/" style="height: 216px; width: 400px;" /></p>
 
 <p>서강 프로그래밍 대회가 열리고 있는 지금도 수많은 별들이 다산관의 하늘을 수놓고 있다.</p>
 
@@ -19,14 +18,11 @@
 
 <p>한편 한나는 우리가 살고 있는 평행우주에 존재하는 모든 별자리를 찍기 위해, 태한이에게서 별자리들의 정보가 담긴 연구 노트를 받았다. 태한이의 연구 노트에는 모든 평행우주의 모든 별자리에 대한 정보가 적혀 있었지만, 안타깝게도 각각의 별자리가 어떤 평행우주에 있는지는 적혀 있지 않았다.</p>
 
-<p>태한이의 연구 노트를 토대로 한나가 찍을 사진의 최대 장 수를 계산해 주자. 한나는 별자리 하나당 한 장의 사진을 찍는다.</p>
-
-				</div>
+<p>태한이의 연구 노트를 토대로 한나가 찍을 사진의 최대 장 수를 계산해 주자. 한나는 별자리 하나당 한 장의 사진을 찍는다.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫 번째 줄에는 모든 평행우주에 존재하는 별자리의 총 수 <em>n</em>이 주어진다. (1 &le; <em>n</em> &le; 10<sup>6</sup>) 별의 수의 총합은 10<sup>6</sup>을 넘지 않는다.</p>
+<p>첫 번째 줄에는 모든 평행우주에 존재하는 별자리의 총 수 <em>n</em>이 주어진다. (1 &le; <em>n</em> &le; 10<sup>6</sup>) 별의 수의 총합은 10<sup>6</sup>을 넘지 않는다.</p>
 
 <p>두 번째 줄부터는 각 별자리의 정보가 주어진다.</p>
 
@@ -34,21 +30,11 @@
 
 <p>이후 <em>s</em> &minus;&nbsp;1개의 줄에 별들 사이의 연결 관계를 의미하는 두 정수 <em>u</em>, <em>v</em>가 주어진다. (0&nbsp;&le; <em>u</em>, <em>v</em> &lt;&nbsp;<em>s</em>, <em>u</em>&nbsp;&ne; <em>v</em>)</p>
 
-<p>편의를 위해 각 별자리 안에서 별들은 0, 1, 2,&nbsp;⋯,&nbsp;<em>s</em> &minus;&nbsp;1번으로 번호가 붙어 있다고 생각하며, <em>u</em> <em>v</em>는 <em>u</em>번 별과 <em>v</em>번 별이 연결되어 있다는 의미이다. 별자리의 위상을 고려할 때는 별의 번호는 고려하지 않는다.</p>
-
-					</div>
+<p>편의를 위해 각 별자리 안에서 별들은 0, 1, 2,&nbsp;⋯,&nbsp;<em>s</em> &minus;&nbsp;1번으로 번호가 붙어 있다고 생각하며, <em>u</em> <em>v</em>는 <em>u</em>번 별과 <em>v</em>번 별이 연결되어 있다는 의미이다. 별자리의 위상을 고려할 때는 별의 번호는 고려하지 않는다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>한나가 찍을 사진의 최대 장 수를 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>한나가 찍을 사진의 최대 장 수를 출력한다.</p>
 
 ## 예제
 
@@ -75,9 +61,3 @@
 ```
 2
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

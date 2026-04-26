@@ -6,14 +6,13 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>BOJ에 있는 문제를&nbsp;본&nbsp;블롭은 쉬는 시간에 이런 문제를 생각해 냈다.</p>
+<p>BOJ에 있는 문제를&nbsp;본&nbsp;블롭은 쉬는 시간에 이런 문제를 생각해 냈다.</p>
 
 <blockquote>
 <p>길이가 $N$인 수열 $A$에서 다음 조건에 맞는 $(i, \ j)$ 쌍의 개수를 구하자!</p>
 
 <ul>
-	<li>$i \lt&nbsp;j$이고&nbsp;$A_i \lt A_j$이다.</li>
+<li>$i \lt&nbsp;j$이고&nbsp;$A_i \lt A_j$이다.</li>
 </ul>
 </blockquote>
 
@@ -26,35 +25,25 @@
 <p>블롭을 위해&nbsp;다음&nbsp;조건을 만족하는 $(i,\ j,\ k,\ l,\ m,\ o,\ p,\ q,\ r,\ s,\ t)$ 쌍의 개수를 $10^9+7$로 나눈 나머지를 구하자.</p>
 
 <ul>
-	<li>$i \lt j \lt k \lt l \lt m \lt o \lt p \lt q \lt r \lt s \lt t$이고,&nbsp;$A_i \lt A_j \lt A_k \lt A_l \lt A_m \lt A_o \lt A_p \lt A_q \lt A_r \lt A_s \lt A_t$이다.</li>
-</ul>
-
-				</div>
+<li>$i \lt j \lt k \lt l \lt m \lt o \lt p \lt q \lt r \lt s \lt t$이고,&nbsp;$A_i \lt A_j \lt A_k \lt A_l \lt A_m \lt A_o \lt A_p \lt A_q \lt A_r \lt A_s \lt A_t$이다.</li>
+</ul>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 수열의 길이 $N$이 주어진다.</p>
+<p>첫째 줄에 수열의 길이 $N$이 주어진다.</p>
 
-<p>둘째 줄에 수열의 원소를 나타내는 $N$개의 정수&nbsp;$A_1, A_2, \cdots, A_N$이&nbsp;공백으로 구분되어&nbsp;주어진다.</p>
-
-					</div>
+<p>둘째 줄에 수열의 원소를 나타내는 $N$개의 정수&nbsp;$A_1, A_2, \cdots, A_N$이&nbsp;공백으로 구분되어&nbsp;주어진다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>첫째 줄에 조건에 맞는 쌍의 개수를 $10^9+7$로 나눈 나머지를 출력한다.</p>
-
-					</div>
+<p>첫째 줄에 조건에 맞는 쌍의 개수를 $10^9+7$로 나눈 나머지를 출력한다.</p>
 
 ## 제한
 
-<div id="problem_limit" class="problem-text">
-			<ul>
-	<li>$1 \le N \le 10^5$</li>
-	<li>$1&nbsp;\le A_i \le&nbsp;N$ $(1 \le&nbsp;i \le&nbsp;N)$</li>
-</ul>
-			</div>
+<ul>
+<li>$1 \le N \le 10^5$</li>
+<li>$1&nbsp;\le A_i \le&nbsp;N$ $(1 \le&nbsp;i \le&nbsp;N)$</li>
+</ul>
 
 ## 예제
 
@@ -70,9 +59,3 @@
 ```
 12
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

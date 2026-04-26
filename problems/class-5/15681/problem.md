@@ -6,21 +6,17 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>간선에 가중치와 방향성이 없는 임의의 루트 있는 트리가 주어졌을 때, 아래의 쿼리에 답해보도록 하자.</p>
+<p>간선에 가중치와 방향성이 없는 임의의 루트 있는 트리가 주어졌을 때, 아래의 쿼리에 답해보도록 하자.</p>
 
 <ul>
-	<li>정점 U를 루트로 하는 서브트리에 속한 정점의 수를 출력한다.</li>
+<li>정점 U를 루트로 하는 서브트리에 속한 정점의 수를 출력한다.</li>
 </ul>
 
-<p>만약 이 문제를 해결하는 데에 어려움이 있다면, 하단의 힌트에 첨부한 문서를 참고하자.</p>
-
-				</div>
+<p>만약 이 문제를 해결하는 데에 어려움이 있다면, 하단의 힌트에 첨부한 문서를 참고하자.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>트리의 정점의 수 N과 루트의 번호 R, 쿼리의 수 Q가 주어진다. (2 &le; N &le; 10<sup>5</sup>, 1 &le; R &le; N, 1 &le; Q &le; 10<sup>5</sup>)</p>
+<p>트리의 정점의 수 N과 루트의 번호 R, 쿼리의 수 Q가 주어진다. (2 &le; N &le; 10<sup>5</sup>, 1 &le; R &le; N, 1 &le; Q &le; 10<sup>5</sup>)</p>
 
 <p>이어 N-1줄에 걸쳐, U V의 형태로 트리에 속한&nbsp;간선의 정보가 주어진다. (1 &le; U, V &le; N, U &ne; V)</p>
 
@@ -28,21 +24,11 @@
 
 <p>이어 Q줄에 걸쳐, 문제에 설명한 U가 하나씩 주어진다. (1 &le; U &le; N)</p>
 
-<p>입력으로 주어지는 트리는 항상 올바른 트리임이 보장된다.</p>
-
-					</div>
+<p>입력으로 주어지는 트리는 항상 올바른 트리임이 보장된다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>Q줄에 걸쳐 각 쿼리의 답을 정수 하나로 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>Q줄에 걸쳐 각 쿼리의 답을 정수 하나로 출력한다.</p>
 
 ## 예제
 
@@ -73,8 +59,7 @@
 
 ## 힌트
 
-<div id="problem_hint" class="problem-text">
-				<p style="text-align: center;"><img alt="" src="https://onlinejudgeimages.s3-ap-northeast-1.amazonaws.com/problem/15681/1.png" style="width: 471px; height: 321px;" /></p>
+<p style="text-align: center;"><img alt="" src="https://onlinejudgeimages.s3-ap-northeast-1.amazonaws.com/problem/15681/1.png" style="width: 471px; height: 321px;" /></p>
 
 <p>그래프란, 정점들과 정점 둘을 잇는 간선들로 이루어진 집합을 의미한다.</p>
 
@@ -107,8 +92,8 @@
 <p>트리에는 몇 가지 중요한 성질이 있는데, 그 중 두 가지만 추려보자면 아래와 같다.</p>
 
 <ul>
-	<li>임의의 두 정점 U와 V에 대해, U에서 V로 가는 최단경로는 유일하다.</li>
-	<li>아무 정점이나 잡고 부모와의 연결을 끊었을 때, 해당 정점과 그 자식들, 그 자식들의 자식들&hellip; 로 이루어진 부분그래프는 트리가 된다.</li>
+<li>임의의 두 정점 U와 V에 대해, U에서 V로 가는 최단경로는 유일하다.</li>
+<li>아무 정점이나 잡고 부모와의 연결을 끊었을 때, 해당 정점과 그 자식들, 그 자식들의 자식들&hellip; 로 이루어진 부분그래프는 트리가 된다.</li>
 </ul>
 
 <p>둘 모두 직관적이며 자명한 사실이므로 증명은 생략한다. 두 번째 성질에서, 끊어진 부분그래프로 만들어진 트리를 &lsquo;서브트리&rsquo; 라고 부른다.</p>
@@ -138,10 +123,10 @@
 <pre>
 def makeTree(currentNode, parent) :
 &nbsp;   for(Node in connect[currentNode]) :
-        if Node != parent:
-            add Node to currentNode&rsquo;s child
-            set Node&rsquo;s parent to currentNode
-            makeTree(Node, currentNode)
+if Node != parent:
+add Node to currentNode&rsquo;s child
+set Node&rsquo;s parent to currentNode
+makeTree(Node, currentNode)
 </pre>
 
 <p><code>currentNode</code>는 현재 탐색 중인 정점이며, <code>parent</code>는 해당 정점의 부모 정점이다.</p>
@@ -158,12 +143,10 @@ def makeTree(currentNode, parent) :
 
 <pre>
 def countSubtreeNodes(currentNode) :
-    size[currentNode] = 1 // 자신도 자신을 루트로 하는 서브트리에 포함되므로 0이 아닌 1에서 시작한다.
-    for Node in currentNode&rsquo;s child:
-        countSubtreeNode(Node)
-        size[currentNode] += size[Node]
+size[currentNode] = 1 // 자신도 자신을 루트로 하는 서브트리에 포함되므로 0이 아닌 1에서 시작한다.
+for Node in currentNode&rsquo;s child:
+countSubtreeNode(Node)
+size[currentNode] += size[Node]
 </pre>
 
-<p>자식 정점들에 대해 모두 서브트리에 속한 정점의 수를 계산하게 만든 뒤 각각의 정점 수를 더해 자신을 루트로 하는 서브트리에 속한 정점의 수를 만들게 된다. 이제 메인 함수 내에서 <code>makeTree(5, -1)</code>과 <code>countSubtreeNodes(5)</code> 를 차례대로 한 번씩 호출할 경우, 5번을 루트로 하는 트리에서 모든 정점에 대해 각 정점을 루트로 하는 서브트리에 속한 정점의 수를 계산해둘 수가 있다. 이를 이용하면, 모든 질의 U에 대해 <code>size[U]</code> 를 출력하기만 하면 되므로, 정점이 10만 개, 질의가 10만 개인 데이터에서도 충분히 빠른 시간 내에 모든 질의를 처리할 수가 있게 될 것이다.</p>
-
-				</div>
+<p>자식 정점들에 대해 모두 서브트리에 속한 정점의 수를 계산하게 만든 뒤 각각의 정점 수를 더해 자신을 루트로 하는 서브트리에 속한 정점의 수를 만들게 된다. 이제 메인 함수 내에서 <code>makeTree(5, -1)</code>과 <code>countSubtreeNodes(5)</code> 를 차례대로 한 번씩 호출할 경우, 5번을 루트로 하는 트리에서 모든 정점에 대해 각 정점을 루트로 하는 서브트리에 속한 정점의 수를 계산해둘 수가 있다. 이를 이용하면, 모든 질의 U에 대해 <code>size[U]</code> 를 출력하기만 하면 되므로, 정점이 10만 개, 질의가 10만 개인 데이터에서도 충분히 빠른 시간 내에 모든 질의를 처리할 수가 있게 될 것이다.</p>

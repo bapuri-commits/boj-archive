@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>상근이는 &quot;얼음을 꿈꾸다&quot; 여행사의 사장이다. 이 여행사는 남극 근처의 섬 N개를 구매해 당일치기 여행을 제공하고 있다. 관광객들에게 가장 인기 있는 동물은 황제 펭귄으로 섬에서 쉽게 찾을 수 있다.</p>
+<p>상근이는 &quot;얼음을 꿈꾸다&quot; 여행사의 사장이다. 이 여행사는 남극 근처의 섬 N개를 구매해 당일치기 여행을 제공하고 있다. 관광객들에게 가장 인기 있는 동물은 황제 펭귄으로 섬에서 쉽게 찾을 수 있다.</p>
 
 <p>여행사는 점점 인기를 얻게 되었고, 이제 보트를 이용하는 것이 효율적이지 않은 상황까지 이르렀다. 상근이는 섬 사이에 다리를 건설해 관광객을 버스로 이동시키려고 한다. 상근이는 컴퓨터 프로그램을 이용해서 다리를 건설하는 과정을 관리하려고 한다.</p>
 
@@ -16,39 +15,26 @@
 <p>상근이의 프로그램은 다음과 같은 세 가지 명령을 수행할 수 있어야 한다.</p>
 
 <ul>
-	<li>&quot;bridge A B&quot; - 섬 A와 B사이에 다리를 건설하는 명령이다. (A와 B는 다르다) 이전까지 지어진 다리를 이용해서 이동할 수 없는 경우에만 다리를 지어야 한다. 다리를 지어야 하면 &quot;yes&quot;, 지을 필요가 없이 이미 이동할 수 있으면 &quot;no&quot;를 출력한다.</li>
-	<li>&quot;penguins A X&quot; - 섬 A에 살고있는 펭귄의 수를 다시 세보니 X마리가 되었다는 명령이다. 아무것도 출력할 필요가 없다.</li>
-	<li>&quot;excursion A B&quot; - 관광객들이 섬 A에서 시작해 B에서 끝나는 여행 경로를 이용하는 명령이다. A에서 B로 갈 수 있는 경우에는 이동하는 섬에 있는 모든 펭귄의 수를 구해 출력한다. (A와 B 포함) 이동할 수 없는 경우에는 &quot;impossible&quot;를 출력한다.</li>
+<li>&quot;bridge A B&quot; - 섬 A와 B사이에 다리를 건설하는 명령이다. (A와 B는 다르다) 이전까지 지어진 다리를 이용해서 이동할 수 없는 경우에만 다리를 지어야 한다. 다리를 지어야 하면 &quot;yes&quot;, 지을 필요가 없이 이미 이동할 수 있으면 &quot;no&quot;를 출력한다.</li>
+<li>&quot;penguins A X&quot; - 섬 A에 살고있는 펭귄의 수를 다시 세보니 X마리가 되었다는 명령이다. 아무것도 출력할 필요가 없다.</li>
+<li>&quot;excursion A B&quot; - 관광객들이 섬 A에서 시작해 B에서 끝나는 여행 경로를 이용하는 명령이다. A에서 B로 갈 수 있는 경우에는 이동하는 섬에 있는 모든 펭귄의 수를 구해 출력한다. (A와 B 포함) 이동할 수 없는 경우에는 &quot;impossible&quot;를 출력한다.</li>
 </ul>
 
-<p>상근이의 프로그램을 작성하시오.</p>
-
-				</div>
+<p>상근이의 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 섬의 수 N (1 &le; N &le; 30,000)이 주어진다.</p>
+<p>첫째 줄에 섬의 수 N (1 &le; N &le; 30,000)이 주어진다.</p>
 
 <p>둘째 줄에는 각 섬에 있는 펭귄의 수가 주어진다.</p>
 
 <p>셋째 줄에는 명령의 개수 Q (1 &le; Q &le; 300,000)가 주어진다.</p>
 
-<p>다음 Q개 줄에는 문제에서 주어진 명령 중 하나가 주어진다.</p>
-
-					</div>
+<p>다음 Q개 줄에는 문제에서 주어진 명령 중 하나가 주어진다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>&quot;bridge&quot;나 &quot;excursion&quot; 명령이 주어질 때 마다 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>&quot;bridge&quot;나 &quot;excursion&quot; 명령이 주어질 때 마다 출력한다.</p>
 
 ## 예제
 
@@ -116,9 +102,3 @@ yes
 13
 no
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

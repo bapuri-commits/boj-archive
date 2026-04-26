@@ -6,29 +6,15 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>N!에서 뒤에서부터 처음 0이 아닌 숫자가 나올 때까지 0의 개수를 구하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>N!에서 뒤에서부터 처음 0이 아닌 숫자가 나올 때까지 0의 개수를 구하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 N이 주어진다. (0 &le; N &le; 500)</p>
-
-					</div>
+<p>첫째 줄에 N이 주어진다. (0 &le; N &le; 500)</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>첫째 줄에 구한 0의 개수를 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>첫째 줄에 구한 0의 개수를 출력한다.</p>
 
 ## 예제
 
@@ -55,9 +41,3 @@
 ```
 0
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

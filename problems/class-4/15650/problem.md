@@ -6,36 +6,22 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>자연수 N과 M이 주어졌을 때, 아래 조건을 만족하는 길이가 M인 수열을 모두 구하는 프로그램을 작성하시오.</p>
+<p>자연수 N과 M이 주어졌을 때, 아래 조건을 만족하는 길이가 M인 수열을 모두 구하는 프로그램을 작성하시오.</p>
 
 <ul>
-	<li>1부터 N까지&nbsp;자연수 중에서 중복 없이 M개를 고른 수열</li>
-	<li>고른 수열은 오름차순이어야 한다.</li>
-</ul>
-
-				</div>
+<li>1부터 N까지&nbsp;자연수 중에서 중복 없이 M개를 고른 수열</li>
+<li>고른 수열은 오름차순이어야 한다.</li>
+</ul>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 자연수 N과 M이 주어진다. (1 &le; M &le; N &le; 8)</p>
-
-					</div>
+<p>첫째 줄에 자연수 N과 M이 주어진다. (1 &le; M &le; N &le; 8)</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>한 줄에 하나씩 문제의 조건을 만족하는 수열을 출력한다. 중복되는 수열을 여러 번 출력하면 안되며, 각 수열은 공백으로 구분해서 출력해야 한다.</p>
+<p>한 줄에 하나씩 문제의 조건을 만족하는 수열을 출력한다. 중복되는 수열을 여러 번 출력하면 안되며, 각 수열은 공백으로 구분해서 출력해야 한다.</p>
 
-<p>수열은 사전 순으로 증가하는 순서로 출력해야 한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>수열은 사전 순으로 증가하는 순서로 출력해야 한다.</p>
 
 ## 예제
 
@@ -81,9 +67,3 @@
 ```
 1 2 3 4
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>성대나라에는 각 도시별로 가뭄을 대비하기 위한 물탱크가 하나씩 존재한다. 이 물탱크들은 모두 연결되어있으며, 루트(성대나라의 수도)가 있는 트리의 형태를 가진다.<br />
+<p>성대나라에는 각 도시별로 가뭄을 대비하기 위한 물탱크가 하나씩 존재한다. 이 물탱크들은 모두 연결되어있으며, 루트(성대나라의 수도)가 있는 트리의 형태를 가진다.<br />
 지금 성대나라는 물탱크의 물을 사용하여 가뭄을 버텨냈으나, 그 영향으로 모든 물탱크에 물이 비어버리고 말았다.</p>
 
 <p>성대나라의 물관리 시스템은 다소 특수해서, 물은 항상 다음과 같은 방식으로 채워진다:</p>
@@ -19,37 +18,24 @@
 
 <p style="text-align: center;"><img alt="" src="https://upload.acmicpc.net/fec2163d-bb74-46cd-b0eb-dad3b005ea12/-/crop/596x510/38,52/-/preview/" style="height: 281px; width: 328px;" /></p>
 
-<p>성대나라의 물탱크 관리 담당인 균관이는 어느 도시에 몇 리터의 물이 저장되어있는지 자신이 궁금해질 때마다 알기를 원한다. 균관이를 도와주는 프로그램을 만들어보자.</p>
-
-				</div>
+<p>성대나라의 물탱크 관리 담당인 균관이는 어느 도시에 몇 리터의 물이 저장되어있는지 자신이 궁금해질 때마다 알기를 원한다. 균관이를 도와주는 프로그램을 만들어보자.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 성대나라의 도시의 수 <em>N&nbsp;</em>(1 &le; <em>N</em> &le; 200,000)과 수도의 번호 <em>C&nbsp;</em>(1 &le; <em>C&nbsp;</em>&le;&nbsp;<em>N</em>)가 공백으로 구분되어 주어진다.</p>
+<p>첫째 줄에 성대나라의 도시의 수 <em>N&nbsp;</em>(1 &le; <em>N</em> &le; 200,000)과 수도의 번호 <em>C&nbsp;</em>(1 &le; <em>C&nbsp;</em>&le;&nbsp;<em>N</em>)가 공백으로 구분되어 주어진다.</p>
 
 <p>둘째 줄부터 <em>N</em>-1개의 줄에 연결되어있는 두 도시의 번호 쌍 <em>x</em>, <em>y</em>가 공백으로 구분되어 주어진다(1 &le; <em>x</em>,&nbsp;<em>y&nbsp;</em>&le; <em>N</em>, <em>x&nbsp;</em>&ne;&nbsp;<em>y</em>). 물탱크의 연결 형태는 트리 구조임이 보장된다.&nbsp;<em>N</em>+1번째 줄에 질의의 수 <em>Q</em>(1 &le; <em>Q&nbsp;</em>&le;&nbsp;200,000)가 주어진다.&nbsp;<em>N</em>+2번째 줄부터 <em>Q</em>개의 줄에 질의가 들어온다. 질의는 다음과 같이 두 종류 중 하나로 주어진다:</p>
 
 <ul>
-	<li>1 <em>A</em> :&nbsp;<em>A</em>도시에 물을 채운다.</li>
-	<li>2 <em>A</em>&nbsp;: 현재 <em>A</em>도시에 얼마만큼의 물이 채워져 있는지 출력하라.</li>
+<li>1 <em>A</em> :&nbsp;<em>A</em>도시에 물을 채운다.</li>
+<li>2 <em>A</em>&nbsp;: 현재 <em>A</em>도시에 얼마만큼의 물이 채워져 있는지 출력하라.</li>
 </ul>
 
-<p>두 경우 모두 1 &le; <em>A</em> &le; <em>N&nbsp;&nbsp;</em>을 만족한다.</p>
-
-					</div>
+<p>두 경우 모두 1 &le; <em>A</em> &le; <em>N&nbsp;&nbsp;</em>을 만족한다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>2로 시작하는 질의가 올 때 마다 그 결과를 한 줄에 하나씩 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>2로 시작하는 질의가 올 때 마다 그 결과를 한 줄에 하나씩 출력한다.</p>
 
 ## 예제
 
@@ -84,9 +70,3 @@
 2
 3
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

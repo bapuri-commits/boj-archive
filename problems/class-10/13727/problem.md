@@ -6,33 +6,19 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>5차원 세계에 사는 구사과는 크기가 2 &times; 2 &times; 2 &times; 2 &times; n인 초콜릿을 가지고 있다.</p>
+<p>5차원 세계에 사는 구사과는 크기가 2 &times; 2 &times; 2 &times; 2 &times; n인 초콜릿을 가지고 있다.</p>
 
 <p>오늘은 초콜릿을 잘라서 크기가 1 &times; 1 &times; 1 &times; 1 &times; 2인 초콜릿을 총 8n개 만들려고 한다. 자르는 방법의 수를 구하는 프로그램을 작성하시오.</p>
 
-<p>초콜릿의 방향은 중요하지 않다. 즉, 1 &times; 1 &times; 1 &times; 2 &times; 1, 2 &times; 1 &times; 1 &times; 1 &times; 1도 가능한 크기이다.</p>
-
-				</div>
+<p>초콜릿의 방향은 중요하지 않다. 즉, 1 &times; 1 &times; 1 &times; 2 &times; 1, 2 &times; 1 &times; 1 &times; 1 &times; 1도 가능한 크기이다.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 n(1 &le; n &le; 10<sup>9</sup>)이 주어진다.</p>
-
-					</div>
+<p>첫째 줄에 n(1 &le; n &le; 10<sup>9</sup>)이 주어진다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>첫째 줄에 방법의 수를 10<sup>9</sup>+7로 나눈 나머지를 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>첫째 줄에 방법의 수를 10<sup>9</sup>+7로 나눈 나머지를 출력한다.</p>
 
 ## 예제
 
@@ -71,9 +57,3 @@
 ```
 930336768
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

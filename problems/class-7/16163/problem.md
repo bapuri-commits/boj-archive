@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>안녕 백준대숲 사람들, 억울한 일이 있어요.</p>
+<p>안녕 백준대숲 사람들, 억울한 일이 있어요.</p>
 
 <p>악랄한 <img alt=":jh05013:" src="https://upload.acmicpc.net/74a7737c-aed4-45ab-ba02-baefc80ce8b4/-/preview/" style="width: 1.5em; height: 1.5em; transform: translateY(-0.15em); display: inline;" />이 <img alt="*" src="https://upload.acmicpc.net/150f1ab6-a14f-4c6a-955f-0b7cf531558e/-/preview/" style="width: 0px; display: inline;" /><a href="https://www.acmicpc.net/problem/15927"><strong>회문은 회문아니야!!</strong></a><img alt="*" src="https://upload.acmicpc.net/150f1ab6-a14f-4c6a-955f-0b7cf531558e/-/preview/" style="width: 0px; display: inline;" /> 이런 문제를 냈어요. 근데 푼 사람이 너무 많은 거예요!</p>
 
@@ -29,28 +28,15 @@
 
 <p>근데 이번에도 낚인 거예요ㅠㅠㅠㅠ 사람들 코드 길이가 다 너무 짧아ㅠㅠㅠㅠㅠㅠ 키파 너무 멍청해요ㅠㅠㅠ</p>
 
-<p>이제 키파는 기만자들에게 복수의 철퇴를 날릴 거예요. 그러니까 여러분이 부분 문자열 중 회문인 것의 개수를 구하는 프로그램을 작성해 주세요!&nbsp;😈</p>
-
-				</div>
+<p>이제 키파는 기만자들에게 복수의 철퇴를 날릴 거예요. 그러니까 여러분이 부분 문자열 중 회문인 것의 개수를 구하는 프로그램을 작성해 주세요!&nbsp;😈</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>길이가 1 이상 200만 이하인 문자열을 드릴게요.&nbsp;알파벳 대문자로만 이루어져 있어요!</p>
-
-					</div>
+<p>길이가 1 이상 200만 이하인 문자열을 드릴게요.&nbsp;알파벳 대문자로만 이루어져 있어요!</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>주어진 문자열의 부분 문자열 중 회문인 것의 개수를 출력해 주세요!</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>주어진 문자열의 부분 문자열 중 회문인 것의 개수를 출력해 주세요!</p>
 
 ## 예제
 
@@ -68,11 +54,8 @@ ABCBA
 
 ## 힌트
 
-<div id="problem_hint" class="problem-text">
-				<p>부분 문자열은 원래 문자열에서 연속해야 해요! 즉 <img alt="`" src="https://upload.acmicpc.net/150f1ab6-a14f-4c6a-955f-0b7cf531558e/-/preview/" style="width: 0px; display: inline;" /><code>AA</code><img alt="`" src="https://upload.acmicpc.net/150f1ab6-a14f-4c6a-955f-0b7cf531558e/-/preview/" style="width: 0px; display: inline;" />는 <img alt="`" src="https://upload.acmicpc.net/150f1ab6-a14f-4c6a-955f-0b7cf531558e/-/preview/" style="width: 0px; display: inline;" /><code>ABCBA</code><img alt="`" src="https://upload.acmicpc.net/150f1ab6-a14f-4c6a-955f-0b7cf531558e/-/preview/" style="width: 0px; display: inline;" />의 부분문자열이 아니에요.</p>
+<p>부분 문자열은 원래 문자열에서 연속해야 해요! 즉 <img alt="`" src="https://upload.acmicpc.net/150f1ab6-a14f-4c6a-955f-0b7cf531558e/-/preview/" style="width: 0px; display: inline;" /><code>AA</code><img alt="`" src="https://upload.acmicpc.net/150f1ab6-a14f-4c6a-955f-0b7cf531558e/-/preview/" style="width: 0px; display: inline;" />는 <img alt="`" src="https://upload.acmicpc.net/150f1ab6-a14f-4c6a-955f-0b7cf531558e/-/preview/" style="width: 0px; display: inline;" /><code>ABCBA</code><img alt="`" src="https://upload.acmicpc.net/150f1ab6-a14f-4c6a-955f-0b7cf531558e/-/preview/" style="width: 0px; display: inline;" />의 부분문자열이 아니에요.</p>
 
 <p>부분 문자열을 가져온 위치가 다르면 다른 문자열로 할게요! 그러니까 예제에서 회문 <img alt="`" src="https://upload.acmicpc.net/150f1ab6-a14f-4c6a-955f-0b7cf531558e/-/preview/" style="width: 0px; display: inline;" /><code>A</code><img alt="`" src="https://upload.acmicpc.net/150f1ab6-a14f-4c6a-955f-0b7cf531558e/-/preview/" style="width: 0px; display: inline;" />는 두 번 세어졌어요.</p>
 
-<p>이 문제는 실화예요ㅠㅠㅠ</p>
-
-				</div>
+<p>이 문제는 실화예요ㅠㅠㅠ</p>

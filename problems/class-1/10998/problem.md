@@ -6,29 +6,15 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>두 정수 A와 B를 입력받은 다음, A&times;B를 출력하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>두 정수 A와 B를 입력받은 다음, A&times;B를 출력하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 A와 B가 주어진다. (0 &lt; A, B &lt; 10)</p>
-
-					</div>
+<p>첫째 줄에 A와 B가 주어진다. (0 &lt; A, B &lt; 10)</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>첫째 줄에 A&times;B를 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>첫째 줄에 A&times;B를 출력한다.</p>
 
 ## 예제
 
@@ -55,9 +41,3 @@
 ```
 12
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

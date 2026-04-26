@@ -6,33 +6,19 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>(A+B)%C는 ((A%C) + (B%C))%C&nbsp;와 같을까?</p>
+<p>(A+B)%C는 ((A%C) + (B%C))%C&nbsp;와 같을까?</p>
 
 <p>(A&times;B)%C는 ((A%C) &times; (B%C))%C 와 같을까?</p>
 
-<p>세 수 A, B, C가 주어졌을 때, 위의 네 가지 값을 구하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>세 수 A, B, C가 주어졌을 때, 위의 네 가지 값을 구하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 A, B, C가 순서대로 주어진다. (2&nbsp;&le; A, B, C &le; 10000)</p>
-
-					</div>
+<p>첫째 줄에 A, B, C가 순서대로 주어진다. (2&nbsp;&le; A, B, C &le; 10000)</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>첫째 줄에 (A+B)%C, 둘째 줄에 ((A%C) + (B%C))%C, 셋째 줄에 (A&times;B)%C, 넷째 줄에 ((A%C) &times; (B%C))%C를 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>첫째 줄에 (A+B)%C, 둘째 줄에 ((A%C) + (B%C))%C, 셋째 줄에 (A&times;B)%C, 넷째 줄에 ((A%C) &times; (B%C))%C를 출력한다.</p>
 
 ## 예제
 
@@ -50,9 +36,3 @@
 0
 0
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

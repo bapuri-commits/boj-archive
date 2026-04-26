@@ -6,41 +6,27 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>The Bytean Road Race is to be held tomorrow in Bytetown city center. The streets of Bytetown form a regular grid: all of them go from the south to the north or from the west to the east. The participants of the race are only allowed to use some given parts of the roads.</p>
+<p>The Bytean Road Race is to be held tomorrow in Bytetown city center. The streets of Bytetown form a regular grid: all of them go from the south to the north or from the west to the east. The participants of the race are only allowed to use some given parts of the roads.</p>
 
 <p>Byteasar&rsquo;s task is to place the event&rsquo;s sponsors&rsquo; banners on some of the crossings, and to do that he has to examine the route map of the race. The map depicts the segments of streets that the runners are allowed to use. There are n crossings and m vertical and horizontal road segments marked on it. Every segment starts and ends at some crossing and does not contain any other crossings. The road segments may only intersect at the crossings.</p>
 
 <p>The crossings are numbered from 1 to n. The race will start at the crossing number 1 and finish at the crossing number n. The runners can pick their routes themselves, however they are required to run only south and east and only along the segments marked on the map. The road segments on the map are chosen in such a way that, by running in accordance with the rules, one can get to the finish from any place, and every place is reachable from the start crossing.</p>
 
-<p>Byteasar wants to place the banners in a way that ensures that no runner will see a banner of the same sponsor twice. Therefore, for some pairs of crossings, Byteasar has to check whether it is possible for the route of some participant to go through both crossings. The race takes place tomorrow, so a program that will help him do the task is urgently needed.</p>
-
-				</div>
+<p>Byteasar wants to place the banners in a way that ensures that no runner will see a banner of the same sponsor twice. Therefore, for some pairs of crossings, Byteasar has to check whether it is possible for the route of some participant to go through both crossings. The race takes place tomorrow, so a program that will help him do the task is urgently needed.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>The first line of the input contains three integers n, m and k (2 &le;&nbsp;n &le; 100 000, 1 &le; m &le; 200 000, 1 &le; k &le; 300 000). They denote the number of crossings on the race route, the number of marked segments on the map and the number of pairs of crossings to be checked, respectively.</p>
+<p>The first line of the input contains three integers n, m and k (2 &le;&nbsp;n &le; 100 000, 1 &le; m &le; 200 000, 1 &le; k &le; 300 000). They denote the number of crossings on the race route, the number of marked segments on the map and the number of pairs of crossings to be checked, respectively.</p>
 
 <p>The following n lines describe the locations of the crossings. The i-th of these lines contains the coordinates of the i-th crossing represented by two integers x<sub>i</sub>, y<sub>i</sub> (&minus;10<sup>9</sup>&nbsp;&le;&nbsp;x<sub>i</sub>, y<sub>i</sub>&nbsp;&le; 10<sup>9</sup>). In addition, x<sub>1</sub> &le; x<sub>n</sub> and y<sub>1</sub>&nbsp;&ge; y<sub>n</sub>. There will be at most one crossing at any given point. The axes of the coordinate system correspond to the real world cardinal directions in the natural way: the OX axis goes towards the east, and the OY axis &mdash; towards the north.</p>
 
 <p>Each of the following m lines contains a description of a single segment on the map, consisting of a pair of integers a<sub>i</sub>, b<sub>i</sub> (1 &le; a<sub>i</sub>, b<sub>i</sub> &le; n,&nbsp;a<sub>i</sub> &ne; b<sub>i</sub>) denoting the indices of crossings connected by the segment. All of these segments are either vertical or horizontal and they may only intersect at common endpoints (the crossings).</p>
 
-<p>The next k lines contain the descriptions of pairs of crossings to be checked. The i-th of these lines contains two integers p<sub>i</sub>, q<sub>i</sub> (1 &le; pi,&nbsp;q<sub>i</sub> &le;&nbsp;n, p<sub>i</sub> &ne;&nbsp;q<sub>i</sub>).</p>
-
-					</div>
+<p>The next k lines contain the descriptions of pairs of crossings to be checked. The i-th of these lines contains two integers p<sub>i</sub>, q<sub>i</sub> (1 &le; pi,&nbsp;q<sub>i</sub> &le;&nbsp;n, p<sub>i</sub> &ne;&nbsp;q<sub>i</sub>).</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>Your program should output k lines. The i-th of these lines should contain the word TAK (i.e., yes in Polish) if it is possible for the route of some participant to go through both crossings p<sub>i</sub> and q<sub>i</sub> (in any order). Otherwise the output should be NIE (no in Polish).</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>Your program should output k lines. The i-th of these lines should contain the word TAK (i.e., yes in Polish) if it is possible for the route of some participant to go through both crossings p<sub>i</sub> and q<sub>i</sub> (in any order). Otherwise the output should be NIE (no in Polish).</p>
 
 ## 예제
 
@@ -81,10 +67,3 @@ NIE
 NIE
 TAK
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				<p style="text-align: center;"><img alt="" src="https://upload.acmicpc.net/90448926-21a9-4536-9045-89e3b218f767/-/preview/" style="width: 311px; height: 323px;" /></p>
-
-				</div>

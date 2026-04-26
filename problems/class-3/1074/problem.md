@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>한수는 크기가 2<sup>N</sup> &times; 2<sup>N</sup>인 2차원 배열을 Z모양으로 탐색하려고 한다. 예를 들어, 2&times;2배열을 왼쪽 위칸, 오른쪽 위칸, 왼쪽 아래칸, 오른쪽 아래칸 순서대로 방문하면 Z모양이다.</p>
+<p>한수는 크기가 2<sup>N</sup> &times; 2<sup>N</sup>인 2차원 배열을 Z모양으로 탐색하려고 한다. 예를 들어, 2&times;2배열을 왼쪽 위칸, 오른쪽 위칸, 왼쪽 아래칸, 오른쪽 아래칸 순서대로 방문하면 Z모양이다.</p>
 
 <p style="text-align:center"><img alt="" src="https://u.acmicpc.net/21c73b56-5a91-43aa-b71f-9b74925c0adc/Screen%20Shot%202020-12-02%20at%208.09.46%20AM.png" style="width: 100px; height: 99px;" /></p>
 
@@ -21,32 +20,22 @@
 
 <p>다음은 N=3일 때의 예이다.</p>
 
-<p style="text-align:center"><img alt="" src="https://u.acmicpc.net/d3e84bb7-9424-4764-ad3a-811e7fcbd53f/Screen%20Shot%202020-12-30%20at%2010.50.47%20PM.png" style="width: 533px; height: 535px;" /></p>
-
-				</div>
+<p style="text-align:center"><img alt="" src="https://u.acmicpc.net/d3e84bb7-9424-4764-ad3a-811e7fcbd53f/Screen%20Shot%202020-12-30%20at%2010.50.47%20PM.png" style="width: 533px; height: 535px;" /></p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 정수 N, r, c가 주어진다.</p>
-
-					</div>
+<p>첫째 줄에 정수 N, r, c가 주어진다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>r행 c열을 몇 번째로 방문했는지 출력한다.</p>
-
-					</div>
+<p>r행 c열을 몇 번째로 방문했는지 출력한다.</p>
 
 ## 제한
 
-<div id="problem_limit" class="problem-text">
-			<ul>
-	<li>1 &le; N &le; 15</li>
-	<li>0 &le; r, c &lt; 2<sup>N</sup></li>
-</ul>
-			</div>
+<ul>
+<li>1 &le; N &le; 15</li>
+<li>0 &le; r, c &lt; 2<sup>N</sup></li>
+</ul>
 
 ## 예제
 
@@ -121,9 +110,3 @@
 ```
 786432
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

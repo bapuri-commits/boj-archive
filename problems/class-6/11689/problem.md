@@ -6,29 +6,15 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>자연수 n이 주어졌을 때, GCD(n, k) = 1을 만족하는 자연수 1 &le; k &le; n 의 개수를 구하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>자연수 n이 주어졌을 때, GCD(n, k) = 1을 만족하는 자연수 1 &le; k &le; n 의 개수를 구하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 자연수 n (1 &le; n &le; 10<sup>12</sup>)이 주어진다.</p>
-
-					</div>
+<p>첫째 줄에 자연수 n (1 &le; n &le; 10<sup>12</sup>)이 주어진다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>GCD(n, k) = 1을 만족하는 자연수 1 &le; k &le; n 의 개수를 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>GCD(n, k) = 1을 만족하는 자연수 1 &le; k &le; n 의 개수를 출력한다.</p>
 
 ## 예제
 
@@ -91,9 +77,3 @@
 ```
 60
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

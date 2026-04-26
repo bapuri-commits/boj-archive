@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>Amazing Coding Magazine is popular among young programmers for its puzzle solving contests offering catchy digital gadgets as the prizes. The magazine for programmers naturally encourages the readers to solve the puzzles by writing programs. Let&rsquo;s give it a try!</p>
+<p>Amazing Coding Magazine is popular among young programmers for its puzzle solving contests offering catchy digital gadgets as the prizes. The magazine for programmers naturally encourages the readers to solve the puzzles by writing programs. Let&rsquo;s give it a try!</p>
 
 <p>The puzzle in the latest issue is on deciding some of the letters in a string (the secret string, in what follows) based on a variety of hints. The figure below depicts an example of the given hints.</p>
 
@@ -25,14 +24,11 @@
 
 <p>In this example, you can decide letters at all the positions of the secret string, which are &ldquo;<code>CCCIPCCIP</code>&rdquo;. In general, the hints may not be enough to decide all the letters in the secret string.</p>
 
-<p>The answer of the puzzle should be letters at the specified positions of the secret string. When the letter at the position specified cannot be decided with the given hints, the symbol ? should be answered.</p>
-
-				</div>
+<p>The answer of the puzzle should be letters at the specified positions of the secret string. When the letter at the position specified cannot be decided with the given hints, the symbol ? should be answered.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>The input consists of a single test case in the following format.</p>
+<p>The input consists of a single test case in the following format.</p>
 
 <pre>
 n a b q
@@ -60,21 +56,11 @@ z<sub>q</sub></pre>
 
 <p>Each of the following q lines has an integer z<sub>i</sub> (1 &le; z<sub>i</sub> &le; n), specifying the position of the letter in the secret string to output.</p>
 
-<p>It is ensured that there exists at least one secret string that matches all the given information. In other words, the given hints have no contradiction.</p>
-
-					</div>
+<p>It is ensured that there exists at least one secret string that matches all the given information. In other words, the given hints have no contradiction.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>The output should be a single line consisting only of q characters. The character at position i of the output should be the letter at position z<sub>i</sub> of the the secret string if it is uniquely determined from the hints, or ? otherwise.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>The output should be a single line consisting only of q characters. The character at position i of the output should be the letter at position z<sub>i</sub> of the the secret string if it is uniquely determined from the hints, or ? otherwise.</p>
 
 ## 예제
 
@@ -118,9 +104,3 @@ ICPC
 ```
 ?A
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

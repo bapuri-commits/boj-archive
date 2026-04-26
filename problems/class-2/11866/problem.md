@@ -6,33 +6,19 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>요세푸스 문제는 다음과 같다.</p>
+<p>요세푸스 문제는 다음과 같다.</p>
 
 <p>1번부터 N번까지 N명의 사람이 원을 이루면서&nbsp;앉아있고, 양의 정수 K(&le; N)가&nbsp;주어진다. 이제 순서대로 K번째 사람을 제거한다. 한 사람이 제거되면 남은 사람들로 이루어진 원을 따라 이 과정을 계속해 나간다. 이 과정은 N명의 사람이 모두 제거될 때까지 계속된다. 원에서 사람들이 제거되는 순서를 (N, K)-요세푸스 순열이라고 한다. 예를 들어 (7, 3)-요세푸스 순열은 &lt;3, 6, 2, 7, 5, 1, 4&gt;이다.</p>
 
-<p>N과 K가 주어지면 (N, K)-요세푸스 순열을 구하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>N과 K가 주어지면 (N, K)-요세푸스 순열을 구하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 N과 K가&nbsp;빈 칸을 사이에 두고 순서대로 주어진다. (1 &le; K &le; N &le; 1,000)</p>
-
-					</div>
+<p>첫째 줄에 N과 K가&nbsp;빈 칸을 사이에 두고 순서대로 주어진다. (1 &le; K &le; N &le; 1,000)</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>예제와 같이 요세푸스 순열을 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>예제와 같이 요세푸스 순열을 출력한다.</p>
 
 ## 예제
 
@@ -47,9 +33,3 @@
 ```
 <3, 6, 2, 7, 5, 1, 4>
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

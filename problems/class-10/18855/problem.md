@@ -6,8 +6,7 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>There are N houses in the JOI kingdom, numbered from 1 to N. The houses lie on a line in numerical order. A citizen lives in each house. The citizen living in the house x (1 &le; x &le; N) is denoted by the citizen x.</p>
+<p>There are N houses in the JOI kingdom, numbered from 1 to N. The houses lie on a line in numerical order. A citizen lives in each house. The citizen living in the house x (1 &le; x &le; N) is denoted by the citizen x.</p>
 
 <p>Recently, new virus appeared, and every citizen was infected with the virus. In order to deal with the problem, M treatment projects are proposed. The cost of the project i (1 &le; i &le; M) is C<sub>i</sub>. If the project i is performed, the following happens:</p>
 
@@ -25,14 +24,11 @@
 
 <p>It is possible to perform more than one project on the same day.</p>
 
-<p>Write a program which, given the number of houses and the information of the treatment projects, determines whether it is possible to satisfy the above condition, and calculates the minimum total cost if it is possible.</p>
-
-				</div>
+<p>Write a program which, given the number of houses and the information of the treatment projects, determines whether it is possible to satisfy the above condition, and calculates the minimum total cost if it is possible.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>Read the following data from the standard input. All the values in the input are integers.</p>
+<p>Read the following data from the standard input. All the values in the input are integers.</p>
 
 <pre>
 N M
@@ -40,28 +36,21 @@ T<sub>1</sub> L<sub>1</sub> R<sub>1</sub> C<sub>1</sub>
 .
 .
 .
-T<sub>M</sub> L<sub>M</sub> R<sub>M</sub> C<sub>M</sub></pre>
-
-					</div>
+T<sub>M</sub> L<sub>M</sub> R<sub>M</sub> C<sub>M</sub></pre>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>Write one line to the standard output. If the condition cannot be satisfied, output &minus;1. Otherwise, output the minimum total cost.</p>
-
-					</div>
+<p>Write one line to the standard output. If the condition cannot be satisfied, output &minus;1. Otherwise, output the minimum total cost.</p>
 
 ## 제한
 
-<div id="problem_limit" class="problem-text">
-			<ul>
-	<li>1 &le; N &le; 1 000 000 000.</li>
-	<li>1 &le; M &le; 100 000.</li>
-	<li>1 &le; T<sub>i</sub> &le; 1 000 000 000 (1 &le; i &le; M).</li>
-	<li>1 &le; L<sub>i</sub> &le; R<sub>i</sub> &le; N (1 &le; i &le; M).</li>
-	<li>1 &le; C<sub>i</sub> &le; 1 000 000 000 (1 &le; i &le; M).</li>
-</ul>
-			</div>
+<ul>
+<li>1 &le; N &le; 1 000 000 000.</li>
+<li>1 &le; M &le; 100 000.</li>
+<li>1 &le; T<sub>i</sub> &le; 1 000 000 000 (1 &le; i &le; M).</li>
+<li>1 &le; L<sub>i</sub> &le; R<sub>i</sub> &le; N (1 &le; i &le; M).</li>
+<li>1 &le; C<sub>i</sub> &le; 1 000 000 000 (1 &le; i &le; M).</li>
+</ul>
 
 ## 예제
 
@@ -115,9 +104,3 @@ T<sub>M</sub> L<sub>M</sub> R<sub>M</sub> C<sub>M</sub></pre>
 ```
 7
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

@@ -6,34 +6,23 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>수 N개가 주어졌을 때, i번째 수부터 j번째 수까지 합을 구하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>수 N개가 주어졌을 때, i번째 수부터 j번째 수까지 합을 구하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 수의 개수 N과 합을 구해야 하는 횟수 M이 주어진다. 둘째 줄에는 N개의 수가 주어진다. 수는 1,000보다 작거나 같은 자연수이다.&nbsp;셋째 줄부터 M개의 줄에는 합을 구해야 하는 구간 i와 j가 주어진다.</p>
-
-					</div>
+<p>첫째 줄에 수의 개수 N과 합을 구해야 하는 횟수 M이 주어진다. 둘째 줄에는 N개의 수가 주어진다. 수는 1,000보다 작거나 같은 자연수이다.&nbsp;셋째 줄부터 M개의 줄에는 합을 구해야 하는 구간 i와 j가 주어진다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>총 M개의 줄에 입력으로 주어진 i번째 수부터 j번째 수까지 합을 출력한다.</p>
-
-					</div>
+<p>총 M개의 줄에 입력으로 주어진 i번째 수부터 j번째 수까지 합을 출력한다.</p>
 
 ## 제한
 
-<div id="problem_limit" class="problem-text">
-			<ul>
-	<li>1 &le; N &le; 100,000</li>
-	<li>1 &le; M &le; 100,000</li>
-	<li>1 &le; i &le; j &le; N</li>
-</ul>
-			</div>
+<ul>
+<li>1 &le; N &le; 100,000</li>
+<li>1 &le; M &le; 100,000</li>
+<li>1 &le; i &le; j &le; N</li>
+</ul>
 
 ## 예제
 
@@ -54,9 +43,3 @@
 9
 1
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

@@ -6,38 +6,27 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>두 정수 A와 B가 주어졌을 때, A와 B를 비교하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>두 정수 A와 B가 주어졌을 때, A와 B를 비교하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 A와 B가 주어진다. A와 B는 공백 한 칸으로 구분되어져 있다.</p>
-
-					</div>
+<p>첫째 줄에 A와 B가 주어진다. A와 B는 공백 한 칸으로 구분되어져 있다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>첫째 줄에 다음 세 가지 중 하나를 출력한다.</p>
+<p>첫째 줄에 다음 세 가지 중 하나를 출력한다.</p>
 
 <ul>
-	<li>A가 B보다 큰 경우에는 &#39;<code>&gt;</code>&#39;를 출력한다.</li>
-	<li>A가 B보다 작은 경우에는 &#39;<code>&lt;</code>&#39;를 출력한다.</li>
-	<li>A와 B가 같은 경우에는 &#39;<code>==</code>&#39;를 출력한다.</li>
-</ul>
-
-					</div>
+<li>A가 B보다 큰 경우에는 &#39;<code>&gt;</code>&#39;를 출력한다.</li>
+<li>A가 B보다 작은 경우에는 &#39;<code>&lt;</code>&#39;를 출력한다.</li>
+<li>A와 B가 같은 경우에는 &#39;<code>==</code>&#39;를 출력한다.</li>
+</ul>
 
 ## 제한
 
-<div id="problem_limit" class="problem-text">
-			<ul>
-	<li>-10,000 &le; A, B &le; 10,000</li>
-</ul>
-			</div>
+<ul>
+<li>-10,000 &le; A, B &le; 10,000</li>
+</ul>
 
 ## 예제
 
@@ -76,9 +65,3 @@
 ```
 ==
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>

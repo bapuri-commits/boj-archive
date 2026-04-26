@@ -6,29 +6,15 @@
 
 ## 문제
 
-<div id="problem_description" class="problem-text">
-				<p>방향 없는 그래프가 주어졌을 때, 연결 요소 (Connected Component)의 개수를 구하는 프로그램을 작성하시오.</p>
-
-				</div>
+<p>방향 없는 그래프가 주어졌을 때, 연결 요소 (Connected Component)의 개수를 구하는 프로그램을 작성하시오.</p>
 
 ## 입력
 
-<div id="problem_input" class="problem-text">
-					<p>첫째 줄에 정점의 개수 N과 간선의 개수 M이 주어진다. (1 &le; N &le; 1,000, 0 &le; M &le; N&times;(N-1)/2) 둘째 줄부터 M개의 줄에 간선의 양 끝점 u와 v가 주어진다. (1 &le; u, v &le; N, u &ne; v) 같은 간선은 한 번만 주어진다.</p>
-
-					</div>
+<p>첫째 줄에 정점의 개수 N과 간선의 개수 M이 주어진다. (1 &le; N &le; 1,000, 0 &le; M &le; N&times;(N-1)/2) 둘째 줄부터 M개의 줄에 간선의 양 끝점 u와 v가 주어진다. (1 &le; u, v &le; N, u &ne; v) 같은 간선은 한 번만 주어진다.</p>
 
 ## 출력
 
-<div id="problem_output" class="problem-text">
-					<p>첫째 줄에 연결 요소의 개수를 출력한다.</p>
-
-					</div>
-
-## 제한
-
-<div id="problem_limit" class="problem-text">
-						</div>
+<p>첫째 줄에 연결 요소의 개수를 출력한다.</p>
 
 ## 예제
 
@@ -68,9 +54,3 @@
 ```
 1
 ```
-
-## 힌트
-
-<div id="problem_hint" class="problem-text">
-				
-				</div>
